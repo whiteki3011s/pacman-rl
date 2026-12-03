@@ -20,10 +20,11 @@ R_WIN = 50.0
 class PacmanEnv(gym.Env):
     metadata = {"render_modes": ["ansi"]}
 
-    def __init__(self, level_id=1, random_level=False, max_level=None, render_mode=None):
+    def __init__(self, level_id=1, random_level=False, max_level=None, render_mode=None, step_decay=True):
         super().__init__()
         self.level_id = level_id
         self.random_level = random_level
+        self.step_decay = step_decay
         self.level_pool = [c for c in load_levels() if max_level is None or c["id"] <= max_level]
         self.render_mode = render_mode
         probe = PacmanGame(get_level(level_id), seed=0)
@@ -44,7 +45,8 @@ class PacmanEnv(gym.Env):
 
     def step(self, action):
         ev = self.game.step(int(action))
-        reward = (R_STEP + (R_STATIONARY if ev.get("stationary") else 0.0)
+        step_pen = (R_STEP + (R_STATIONARY if ev.get("stationary") else 0.0)) if self.step_decay else 0.0
+        reward = (step_pen
                   + R_PELLET * ev["pellets"] + R_POWER * ev["power"]
                   + R_GHOST * ev["ghosts_eaten"]
                   + (R_DEATH if ev["died"] else 0.0) + (R_WIN if ev["won"] else 0.0))

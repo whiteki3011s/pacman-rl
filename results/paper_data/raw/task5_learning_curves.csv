@@ -1,0 +1,1040 @@
+variant,train_seed,timesteps,reward,score,length
+"a) AdaptiveAvgPool2d(15,15) scratch",0,600,-19.05,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,1200,-3.5,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,1800,-5.4,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,2346,5.09,4,546
+"a) AdaptiveAvgPool2d(15,15) scratch",0,2798,5.58,21,452
+"a) AdaptiveAvgPool2d(15,15) scratch",0,3398,14.8,21,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,3998,19.75,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,4578,-8.3,0,580
+"a) AdaptiveAvgPool2d(15,15) scratch",0,5178,21.15,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,5778,17.85,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,6170,-10.32,86,392
+"a) AdaptiveAvgPool2d(15,15) scratch",0,6763,-8.08,0,593
+"a) AdaptiveAvgPool2d(15,15) scratch",0,7363,28.2,4,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,7731,7.52,0,368
+"a) AdaptiveAvgPool2d(15,15) scratch",0,8123,-4.12,18,392
+"a) AdaptiveAvgPool2d(15,15) scratch",0,8550,18.13,0,427
+"a) AdaptiveAvgPool2d(15,15) scratch",0,9085,13.85,0,535
+"a) AdaptiveAvgPool2d(15,15) scratch",0,9685,26.5,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,10247,6.13,0,562
+"a) AdaptiveAvgPool2d(15,15) scratch",0,10695,6.42,0,448
+"a) AdaptiveAvgPool2d(15,15) scratch",0,11295,41.2,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,11895,1.2,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,12495,27.05,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,12977,18.63,21,482
+"a) AdaptiveAvgPool2d(15,15) scratch",0,13577,44.1,42,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,14147,29.15,12,570
+"a) AdaptiveAvgPool2d(15,15) scratch",0,14747,26.05,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,15173,14.64,20,426
+"a) AdaptiveAvgPool2d(15,15) scratch",0,15539,14.09,0,366
+"a) AdaptiveAvgPool2d(15,15) scratch",0,15994,1.9,47,455
+"a) AdaptiveAvgPool2d(15,15) scratch",0,16469,3.8,0,475
+"a) AdaptiveAvgPool2d(15,15) scratch",0,16843,-2.74,83,374
+"a) AdaptiveAvgPool2d(15,15) scratch",0,17403,18.4,71,560
+"a) AdaptiveAvgPool2d(15,15) scratch",0,17826,11.37,0,423
+"a) AdaptiveAvgPool2d(15,15) scratch",0,18308,9.63,40,482
+"a) AdaptiveAvgPool2d(15,15) scratch",0,18678,18.25,68,370
+"a) AdaptiveAvgPool2d(15,15) scratch",0,19048,9.85,0,370
+"a) AdaptiveAvgPool2d(15,15) scratch",0,19498,20.1,0,450
+"a) AdaptiveAvgPool2d(15,15) scratch",0,19957,0.41,0,459
+"a) AdaptiveAvgPool2d(15,15) scratch",0,20302,6.0,65,345
+"a) AdaptiveAvgPool2d(15,15) scratch",0,20902,15.75,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,21270,15.17,0,368
+"a) AdaptiveAvgPool2d(15,15) scratch",0,21837,2.38,14,567
+"a) AdaptiveAvgPool2d(15,15) scratch",0,22123,-5.31,3,286
+"a) AdaptiveAvgPool2d(15,15) scratch",0,22723,0.25,37,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,23251,0.07,0,528
+"a) AdaptiveAvgPool2d(15,15) scratch",0,23729,12.07,0,478
+"a) AdaptiveAvgPool2d(15,15) scratch",0,24099,5.95,5,370
+"a) AdaptiveAvgPool2d(15,15) scratch",0,24447,0.82,0,348
+"a) AdaptiveAvgPool2d(15,15) scratch",0,24714,6.78,0,267
+"a) AdaptiveAvgPool2d(15,15) scratch",0,25001,7.33,0,287
+"a) AdaptiveAvgPool2d(15,15) scratch",0,25402,40.54,161,401
+"a) AdaptiveAvgPool2d(15,15) scratch",0,25694,9.43,12,292
+"a) AdaptiveAvgPool2d(15,15) scratch",0,26171,-17.52,0,477
+"a) AdaptiveAvgPool2d(15,15) scratch",0,26476,-9.95,0,305
+"a) AdaptiveAvgPool2d(15,15) scratch",0,26926,7.5,0,450
+"a) AdaptiveAvgPool2d(15,15) scratch",0,27432,13.69,0,506
+"a) AdaptiveAvgPool2d(15,15) scratch",0,27913,-14.91,0,481
+"a) AdaptiveAvgPool2d(15,15) scratch",0,28284,12.14,0,371
+"a) AdaptiveAvgPool2d(15,15) scratch",0,28633,19.31,70,349
+"a) AdaptiveAvgPool2d(15,15) scratch",0,28945,0.68,1,312
+"a) AdaptiveAvgPool2d(15,15) scratch",0,29466,36.34,21,521
+"a) AdaptiveAvgPool2d(15,15) scratch",0,30066,32.55,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,30414,13.12,33,348
+"a) AdaptiveAvgPool2d(15,15) scratch",0,31014,8.4,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,31357,12.67,0,343
+"a) AdaptiveAvgPool2d(15,15) scratch",0,31834,39.78,103,477
+"a) AdaptiveAvgPool2d(15,15) scratch",0,32367,16.27,0,533
+"a) AdaptiveAvgPool2d(15,15) scratch",0,32740,18.42,44,373
+"a) AdaptiveAvgPool2d(15,15) scratch",0,33164,17.51,37,424
+"a) AdaptiveAvgPool2d(15,15) scratch",0,33529,33.7,55,365
+"a) AdaptiveAvgPool2d(15,15) scratch",0,33878,27.11,154,349
+"a) AdaptiveAvgPool2d(15,15) scratch",0,34368,11.65,29,490
+"a) AdaptiveAvgPool2d(15,15) scratch",0,34691,37.37,171,323
+"a) AdaptiveAvgPool2d(15,15) scratch",0,35167,-4.31,0,476
+"a) AdaptiveAvgPool2d(15,15) scratch",0,35425,-7.73,0,258
+"a) AdaptiveAvgPool2d(15,15) scratch",0,35765,5.85,9,340
+"a) AdaptiveAvgPool2d(15,15) scratch",0,36109,19.86,0,344
+"a) AdaptiveAvgPool2d(15,15) scratch",0,36643,31.91,109,534
+"a) AdaptiveAvgPool2d(15,15) scratch",0,37243,22.75,6,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,37724,-7.06,6,481
+"a) AdaptiveAvgPool2d(15,15) scratch",0,38289,12.65,0,565
+"a) AdaptiveAvgPool2d(15,15) scratch",0,38748,11.01,46,459
+"a) AdaptiveAvgPool2d(15,15) scratch",0,39123,5.5,0,375
+"a) AdaptiveAvgPool2d(15,15) scratch",0,39622,36.46,0,499
+"a) AdaptiveAvgPool2d(15,15) scratch",0,40222,15.05,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,40571,6.01,9,349
+"a) AdaptiveAvgPool2d(15,15) scratch",0,41171,29.45,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,41494,6.42,0,323
+"a) AdaptiveAvgPool2d(15,15) scratch",0,41900,28.84,40,406
+"a) AdaptiveAvgPool2d(15,15) scratch",0,42255,22.55,69,355
+"a) AdaptiveAvgPool2d(15,15) scratch",0,42765,28.95,12,510
+"a) AdaptiveAvgPool2d(15,15) scratch",0,43365,8.3,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",0,43792,34.73,75,427
+"a) AdaptiveAvgPool2d(15,15) scratch",0,44377,35.55,66,585
+"a) AdaptiveAvgPool2d(15,15) scratch",0,44964,18.23,16,587
+"a) AdaptiveAvgPool2d(15,15) scratch",0,45358,6.36,0,394
+"a) AdaptiveAvgPool2d(15,15) scratch",0,45758,54.25,233,400
+"a) AdaptiveAvgPool2d(15,15) scratch",0,46155,-12.57,0,397
+"a) AdaptiveAvgPool2d(15,15) scratch",0,46476,-1.31,54,321
+"a) AdaptiveAvgPool2d(15,15) scratch",0,46714,-8.73,15,238
+"a) AdaptiveAvgPool2d(15,15) scratch",0,47093,29.21,17,379
+"a) AdaptiveAvgPool2d(15,15) scratch",0,47578,-10.5,0,485
+"a) AdaptiveAvgPool2d(15,15) scratch",0,47974,19.54,0,396
+"a) AdaptiveAvgPool2d(15,15) scratch",0,48389,15.9,0,415
+"a) AdaptiveAvgPool2d(15,15) scratch",0,48789,12.2,0,400
+"a) AdaptiveAvgPool2d(15,15) scratch",0,49296,20.23,49,507
+"a) AdaptiveAvgPool2d(15,15) scratch",0,49773,43.13,33,477
+"a) AdaptiveAvgPool2d(15,15) scratch",0,50016,11.07,84,243
+"a) AdaptiveAvgPool2d(15,15) scratch",0,50403,46.13,185,387
+"a) AdaptiveAvgPool2d(15,15) scratch",0,50933,22.6,0,530
+"a) AdaptiveAvgPool2d(15,15) scratch",1,600,-5.6,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",1,1200,-3.0,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",1,1656,-9.96,0,456
+"a) AdaptiveAvgPool2d(15,15) scratch",1,2256,24.3,8,600
+"a) AdaptiveAvgPool2d(15,15) scratch",1,2651,4.6,0,395
+"a) AdaptiveAvgPool2d(15,15) scratch",1,3251,28.1,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",1,3812,7.59,0,561
+"a) AdaptiveAvgPool2d(15,15) scratch",1,4341,23.71,32,529
+"a) AdaptiveAvgPool2d(15,15) scratch",1,4732,9.69,0,391
+"a) AdaptiveAvgPool2d(15,15) scratch",1,5332,7.85,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",1,5863,9.69,0,531
+"a) AdaptiveAvgPool2d(15,15) scratch",1,6341,-14.03,0,478
+"a) AdaptiveAvgPool2d(15,15) scratch",1,6924,12.57,0,583
+"a) AdaptiveAvgPool2d(15,15) scratch",1,7374,9.75,0,450
+"a) AdaptiveAvgPool2d(15,15) scratch",1,7720,28.54,39,346
+"a) AdaptiveAvgPool2d(15,15) scratch",1,8165,2.3,0,445
+"a) AdaptiveAvgPool2d(15,15) scratch",1,8530,7.1,0,365
+"a) AdaptiveAvgPool2d(15,15) scratch",1,9030,4.1,0,500
+"a) AdaptiveAvgPool2d(15,15) scratch",1,9450,-11.8,0,420
+"a) AdaptiveAvgPool2d(15,15) scratch",1,9826,4.04,0,376
+"a) AdaptiveAvgPool2d(15,15) scratch",1,10142,-2.86,11,316
+"a) AdaptiveAvgPool2d(15,15) scratch",1,10675,7.17,44,533
+"a) AdaptiveAvgPool2d(15,15) scratch",1,11158,-15.78,0,483
+"a) AdaptiveAvgPool2d(15,15) scratch",1,11501,1.72,0,343
+"a) AdaptiveAvgPool2d(15,15) scratch",1,12084,-20.23,0,583
+"a) AdaptiveAvgPool2d(15,15) scratch",1,12587,3.02,0,503
+"a) AdaptiveAvgPool2d(15,15) scratch",1,13063,2.49,0,476
+"a) AdaptiveAvgPool2d(15,15) scratch",1,13564,10.54,0,501
+"a) AdaptiveAvgPool2d(15,15) scratch",1,14066,20.18,0,502
+"a) AdaptiveAvgPool2d(15,15) scratch",1,14408,-16.67,0,342
+"a) AdaptiveAvgPool2d(15,15) scratch",1,14973,22.55,0,565
+"a) AdaptiveAvgPool2d(15,15) scratch",1,15400,13.98,3,427
+"a) AdaptiveAvgPool2d(15,15) scratch",1,15826,15.04,64,426
+"a) AdaptiveAvgPool2d(15,15) scratch",1,16305,-14.44,0,479
+"a) AdaptiveAvgPool2d(15,15) scratch",1,16769,0.46,0,464
+"a) AdaptiveAvgPool2d(15,15) scratch",1,17321,29.28,0,552
+"a) AdaptiveAvgPool2d(15,15) scratch",1,17746,9.35,0,425
+"a) AdaptiveAvgPool2d(15,15) scratch",1,18092,-1.51,23,346
+"a) AdaptiveAvgPool2d(15,15) scratch",1,18495,-12.03,0,403
+"a) AdaptiveAvgPool2d(15,15) scratch",1,18939,-14.79,0,444
+"a) AdaptiveAvgPool2d(15,15) scratch",1,19363,9.46,30,424
+"a) AdaptiveAvgPool2d(15,15) scratch",1,19737,9.81,136,374
+"a) AdaptiveAvgPool2d(15,15) scratch",1,20110,1.47,59,373
+"a) AdaptiveAvgPool2d(15,15) scratch",1,20428,-2.13,44,318
+"a) AdaptiveAvgPool2d(15,15) scratch",1,20879,14.69,0,451
+"a) AdaptiveAvgPool2d(15,15) scratch",1,21479,11.85,12,600
+"a) AdaptiveAvgPool2d(15,15) scratch",1,21963,-3.24,37,484
+"a) AdaptiveAvgPool2d(15,15) scratch",1,22319,8.64,9,356
+"a) AdaptiveAvgPool2d(15,15) scratch",1,22770,2.69,0,451
+"a) AdaptiveAvgPool2d(15,15) scratch",1,23085,3.4,62,315
+"a) AdaptiveAvgPool2d(15,15) scratch",1,23644,12.81,0,559
+"a) AdaptiveAvgPool2d(15,15) scratch",1,24121,-13.47,0,477
+"a) AdaptiveAvgPool2d(15,15) scratch",1,24570,23.81,0,449
+"a) AdaptiveAvgPool2d(15,15) scratch",1,24885,7.5,26,315
+"a) AdaptiveAvgPool2d(15,15) scratch",1,25485,3.45,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",1,25976,-6.51,0,491
+"a) AdaptiveAvgPool2d(15,15) scratch",1,26515,43.01,99,539
+"a) AdaptiveAvgPool2d(15,15) scratch",1,26944,46.46,98,429
+"a) AdaptiveAvgPool2d(15,15) scratch",1,27479,45.55,72,535
+"a) AdaptiveAvgPool2d(15,15) scratch",1,27952,30.97,0,473
+"a) AdaptiveAvgPool2d(15,15) scratch",1,28381,24.91,38,429
+"a) AdaptiveAvgPool2d(15,15) scratch",1,28651,12.75,34,270
+"a) AdaptiveAvgPool2d(15,15) scratch",1,29179,29.17,13,528
+"a) AdaptiveAvgPool2d(15,15) scratch",1,29771,35.78,134,592
+"a) AdaptiveAvgPool2d(15,15) scratch",1,30283,16.48,26,512
+"a) AdaptiveAvgPool2d(15,15) scratch",1,30680,15.98,103,397
+"a) AdaptiveAvgPool2d(15,15) scratch",1,31280,19.35,72,600
+"a) AdaptiveAvgPool2d(15,15) scratch",1,31659,0.46,21,379
+"a) AdaptiveAvgPool2d(15,15) scratch",1,32065,25.74,14,406
+"a) AdaptiveAvgPool2d(15,15) scratch",1,32603,14.72,72,538
+"a) AdaptiveAvgPool2d(15,15) scratch",1,33087,16.96,18,484
+"a) AdaptiveAvgPool2d(15,15) scratch",1,33679,28.68,9,592
+"a) AdaptiveAvgPool2d(15,15) scratch",1,34133,8.46,72,454
+"a) AdaptiveAvgPool2d(15,15) scratch",1,34600,62.78,197,467
+"a) AdaptiveAvgPool2d(15,15) scratch",1,35098,30.67,0,498
+"a) AdaptiveAvgPool2d(15,15) scratch",1,35498,34.35,36,400
+"a) AdaptiveAvgPool2d(15,15) scratch",1,36054,26.69,0,556
+"a) AdaptiveAvgPool2d(15,15) scratch",1,36556,22.93,44,502
+"a) AdaptiveAvgPool2d(15,15) scratch",1,37156,8.55,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",1,37492,22.14,0,336
+"a) AdaptiveAvgPool2d(15,15) scratch",1,38023,15.99,15,531
+"a) AdaptiveAvgPool2d(15,15) scratch",1,38391,32.42,56,368
+"a) AdaptiveAvgPool2d(15,15) scratch",1,38715,-1.89,0,324
+"a) AdaptiveAvgPool2d(15,15) scratch",1,39035,6.05,103,320
+"a) AdaptiveAvgPool2d(15,15) scratch",1,39410,22.85,58,375
+"a) AdaptiveAvgPool2d(15,15) scratch",1,39820,-8.0,62,410
+"a) AdaptiveAvgPool2d(15,15) scratch",1,40135,22.85,123,315
+"a) AdaptiveAvgPool2d(15,15) scratch",1,40553,23.67,4,418
+"a) AdaptiveAvgPool2d(15,15) scratch",1,40949,20.64,29,396
+"a) AdaptiveAvgPool2d(15,15) scratch",1,41549,33.15,31,600
+"a) AdaptiveAvgPool2d(15,15) scratch",1,42149,51.45,60,600
+"a) AdaptiveAvgPool2d(15,15) scratch",1,42633,32.36,62,484
+"a) AdaptiveAvgPool2d(15,15) scratch",1,43233,16.7,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",1,43717,-8.89,0,484
+"a) AdaptiveAvgPool2d(15,15) scratch",1,44310,31.87,0,593
+"a) AdaptiveAvgPool2d(15,15) scratch",1,44910,29.05,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",1,45392,21.48,0,482
+"a) AdaptiveAvgPool2d(15,15) scratch",1,45954,23.38,21,562
+"a) AdaptiveAvgPool2d(15,15) scratch",1,46413,22.16,0,459
+"a) AdaptiveAvgPool2d(15,15) scratch",1,46802,23.76,56,389
+"a) AdaptiveAvgPool2d(15,15) scratch",1,47123,9.79,0,321
+"a) AdaptiveAvgPool2d(15,15) scratch",1,47631,11.97,0,508
+"a) AdaptiveAvgPool2d(15,15) scratch",1,48078,9.18,0,447
+"a) AdaptiveAvgPool2d(15,15) scratch",1,48400,43.58,230,322
+"a) AdaptiveAvgPool2d(15,15) scratch",1,48875,8.95,23,475
+"a) AdaptiveAvgPool2d(15,15) scratch",1,49303,35.37,101,428
+"a) AdaptiveAvgPool2d(15,15) scratch",1,49682,29.26,54,379
+"a) AdaptiveAvgPool2d(15,15) scratch",1,50056,21.71,0,374
+"a) AdaptiveAvgPool2d(15,15) scratch",1,50305,4.21,19,249
+"a) AdaptiveAvgPool2d(15,15) scratch",1,50894,21.61,0,589
+"a) AdaptiveAvgPool2d(15,15) scratch",2,567,6.43,53,567
+"a) AdaptiveAvgPool2d(15,15) scratch",2,1100,-20.28,0,533
+"a) AdaptiveAvgPool2d(15,15) scratch",2,1700,-1.7,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",2,2300,25.75,150,600
+"a) AdaptiveAvgPool2d(15,15) scratch",2,2649,-11.69,0,349
+"a) AdaptiveAvgPool2d(15,15) scratch",2,3188,25.11,0,539
+"a) AdaptiveAvgPool2d(15,15) scratch",2,3724,30.74,0,536
+"a) AdaptiveAvgPool2d(15,15) scratch",2,4151,-24.22,5,427
+"a) AdaptiveAvgPool2d(15,15) scratch",2,4751,47.25,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",2,5178,-7.12,63,427
+"a) AdaptiveAvgPool2d(15,15) scratch",2,5778,11.2,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",2,6231,12.02,46,453
+"a) AdaptiveAvgPool2d(15,15) scratch",2,6831,-5.25,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",2,7366,-2.95,15,535
+"a) AdaptiveAvgPool2d(15,15) scratch",2,7825,6.41,10,459
+"a) AdaptiveAvgPool2d(15,15) scratch",2,8304,-9.84,34,479
+"a) AdaptiveAvgPool2d(15,15) scratch",2,8769,-7.75,0,465
+"a) AdaptiveAvgPool2d(15,15) scratch",2,9266,25.98,0,497
+"a) AdaptiveAvgPool2d(15,15) scratch",2,9741,1.0,6,475
+"a) AdaptiveAvgPool2d(15,15) scratch",2,10305,-3.79,0,564
+"a) AdaptiveAvgPool2d(15,15) scratch",2,10838,19.47,34,533
+"a) AdaptiveAvgPool2d(15,15) scratch",2,11405,10.78,0,567
+"a) AdaptiveAvgPool2d(15,15) scratch",2,11856,29.34,7,451
+"a) AdaptiveAvgPool2d(15,15) scratch",2,12315,-1.69,53,459
+"a) AdaptiveAvgPool2d(15,15) scratch",2,12635,19.15,158,320
+"a) AdaptiveAvgPool2d(15,15) scratch",2,13166,27.94,7,531
+"a) AdaptiveAvgPool2d(15,15) scratch",2,13766,5.0,28,600
+"a) AdaptiveAvgPool2d(15,15) scratch",2,14224,0.27,0,458
+"a) AdaptiveAvgPool2d(15,15) scratch",2,14634,27.95,169,410
+"a) AdaptiveAvgPool2d(15,15) scratch",2,15234,41.8,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",2,15582,11.02,0,348
+"a) AdaptiveAvgPool2d(15,15) scratch",2,16182,20.6,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",2,16602,16.1,0,420
+"a) AdaptiveAvgPool2d(15,15) scratch",2,17135,41.02,107,533
+"a) AdaptiveAvgPool2d(15,15) scratch",2,17555,20.7,70,420
+"a) AdaptiveAvgPool2d(15,15) scratch",2,18008,19.67,80,453
+"a) AdaptiveAvgPool2d(15,15) scratch",2,18464,6.94,30,456
+"a) AdaptiveAvgPool2d(15,15) scratch",2,18737,8.57,15,273
+"a) AdaptiveAvgPool2d(15,15) scratch",2,19061,12.31,84,324
+"a) AdaptiveAvgPool2d(15,15) scratch",2,19619,37.17,45,558
+"a) AdaptiveAvgPool2d(15,15) scratch",2,20219,44.15,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",2,20697,44.82,162,478
+"a) AdaptiveAvgPool2d(15,15) scratch",2,21065,-2.93,0,368
+"a) AdaptiveAvgPool2d(15,15) scratch",2,21620,11.9,10,555
+"a) AdaptiveAvgPool2d(15,15) scratch",2,22162,15.88,0,542
+"a) AdaptiveAvgPool2d(15,15) scratch",2,22611,39.96,133,449
+"a) AdaptiveAvgPool2d(15,15) scratch",2,23108,29.98,59,497
+"a) AdaptiveAvgPool2d(15,15) scratch",2,23708,16.6,57,600
+"a) AdaptiveAvgPool2d(15,15) scratch",2,24241,25.22,0,533
+"a) AdaptiveAvgPool2d(15,15) scratch",2,24803,7.28,0,562
+"a) AdaptiveAvgPool2d(15,15) scratch",2,25303,33.9,112,500
+"a) AdaptiveAvgPool2d(15,15) scratch",2,25780,20.78,31,477
+"a) AdaptiveAvgPool2d(15,15) scratch",2,26380,25.05,0,600
+"a) AdaptiveAvgPool2d(15,15) scratch",2,26784,-8.29,2,404
+"a) AdaptiveAvgPool2d(15,15) scratch",2,27184,28.4,27,400
+"a) AdaptiveAvgPool2d(15,15) scratch",2,27660,7.24,29,476
+"a) AdaptiveAvgPool2d(15,15) scratch",2,28085,20.05,0,425
+"a) AdaptiveAvgPool2d(15,15) scratch",2,28673,14.62,59,588
+"a) AdaptiveAvgPool2d(15,15) scratch",2,28964,8.64,35,291
+"a) AdaptiveAvgPool2d(15,15) scratch",2,29418,19.46,0,454
+"a) AdaptiveAvgPool2d(15,15) scratch",2,29815,32.93,161,397
+"a) AdaptiveAvgPool2d(15,15) scratch",2,30291,0.14,0,476
+"a) AdaptiveAvgPool2d(15,15) scratch",2,30533,11.68,22,242
+"a) AdaptiveAvgPool2d(15,15) scratch",2,30912,29.61,58,379
+"a) AdaptiveAvgPool2d(15,15) scratch",2,31209,28.23,151,297
+"a) AdaptiveAvgPool2d(15,15) scratch",2,31692,32.62,258,483
+"a) AdaptiveAvgPool2d(15,15) scratch",2,32166,62.36,140,474
+"a) AdaptiveAvgPool2d(15,15) scratch",2,32433,9.48,100,267
+"a) AdaptiveAvgPool2d(15,15) scratch",2,32855,36.63,37,422
+"a) AdaptiveAvgPool2d(15,15) scratch",2,33312,43.43,36,457
+"a) AdaptiveAvgPool2d(15,15) scratch",2,33729,30.93,91,417
+"a) AdaptiveAvgPool2d(15,15) scratch",2,34329,34.0,24,600
+"a) AdaptiveAvgPool2d(15,15) scratch",2,34759,41.25,285,430
+"a) AdaptiveAvgPool2d(15,15) scratch",2,35156,22.98,0,397
+"a) AdaptiveAvgPool2d(15,15) scratch",2,35689,38.12,35,533
+"a) AdaptiveAvgPool2d(15,15) scratch",2,36138,43.36,0,449
+"a) AdaptiveAvgPool2d(15,15) scratch",2,36539,16.54,5,401
+"a) AdaptiveAvgPool2d(15,15) scratch",2,36867,4.47,22,328
+"a) AdaptiveAvgPool2d(15,15) scratch",2,37269,-2.32,15,402
+"a) AdaptiveAvgPool2d(15,15) scratch",2,37535,-4.21,50,266
+"a) AdaptiveAvgPool2d(15,15) scratch",2,37880,40.05,150,345
+"a) AdaptiveAvgPool2d(15,15) scratch",2,38304,-10.54,0,424
+"a) AdaptiveAvgPool2d(15,15) scratch",2,38703,39.51,24,399
+"a) AdaptiveAvgPool2d(15,15) scratch",2,39155,29.93,1,452
+"a) AdaptiveAvgPool2d(15,15) scratch",2,39603,4.67,0,448
+"a) AdaptiveAvgPool2d(15,15) scratch",2,39921,14.82,0,318
+"a) AdaptiveAvgPool2d(15,15) scratch",2,40315,12.01,21,394
+"a) AdaptiveAvgPool2d(15,15) scratch",2,40742,-7.62,28,427
+"a) AdaptiveAvgPool2d(15,15) scratch",2,41249,-9.27,0,507
+"a) AdaptiveAvgPool2d(15,15) scratch",2,41621,39.23,159,372
+"a) AdaptiveAvgPool2d(15,15) scratch",2,41968,-2.37,0,347
+"a) AdaptiveAvgPool2d(15,15) scratch",2,42520,15.03,52,552
+"a) AdaptiveAvgPool2d(15,15) scratch",2,43002,12.83,35,482
+"a) AdaptiveAvgPool2d(15,15) scratch",2,43519,4.88,0,517
+"a) AdaptiveAvgPool2d(15,15) scratch",2,43976,25.53,15,457
+"a) AdaptiveAvgPool2d(15,15) scratch",2,44424,25.22,108,448
+"a) AdaptiveAvgPool2d(15,15) scratch",2,44786,-3.97,65,362
+"a) AdaptiveAvgPool2d(15,15) scratch",2,45159,-4.83,0,373
+"a) AdaptiveAvgPool2d(15,15) scratch",2,45503,9.81,59,344
+"a) AdaptiveAvgPool2d(15,15) scratch",2,45829,13.44,81,326
+"a) AdaptiveAvgPool2d(15,15) scratch",2,46119,21.55,62,290
+"a) AdaptiveAvgPool2d(15,15) scratch",2,46628,-4.59,0,509
+"a) AdaptiveAvgPool2d(15,15) scratch",2,47127,-4.34,11,499
+"a) AdaptiveAvgPool2d(15,15) scratch",2,47727,29.85,50,600
+"a) AdaptiveAvgPool2d(15,15) scratch",2,48040,10.82,56,313
+"a) AdaptiveAvgPool2d(15,15) scratch",2,48519,-6.34,0,479
+"a) AdaptiveAvgPool2d(15,15) scratch",2,48897,-6.18,0,378
+"a) AdaptiveAvgPool2d(15,15) scratch",2,49240,-5.33,0,343
+"a) AdaptiveAvgPool2d(15,15) scratch",2,49672,13.93,166,432
+"a) AdaptiveAvgPool2d(15,15) scratch",2,50097,27.9,46,425
+"a) AdaptiveAvgPool2d(15,15) scratch",2,50519,7.68,24,422
+"a) AdaptiveAvgPool2d(15,15) scratch",2,50967,27.97,79,448
+b) No AdaptivePool (Flat 64x31x28),0,600,-1.35,0,600
+b) No AdaptivePool (Flat 64x31x28),0,1200,2.45,0,600
+b) No AdaptivePool (Flat 64x31x28),0,1800,0.8,0,600
+b) No AdaptivePool (Flat 64x31x28),0,2327,-8.52,0,527
+b) No AdaptivePool (Flat 64x31x28),0,2782,-26.3,0,455
+b) No AdaptivePool (Flat 64x31x28),0,3382,14.7,7,600
+b) No AdaptivePool (Flat 64x31x28),0,3982,-1.35,0,600
+b) No AdaptivePool (Flat 64x31x28),0,4582,15.6,0,600
+b) No AdaptivePool (Flat 64x31x28),0,5068,-20.41,0,486
+b) No AdaptivePool (Flat 64x31x28),0,5668,-9.95,0,600
+b) No AdaptivePool (Flat 64x31x28),0,6268,4.9,0,600
+b) No AdaptivePool (Flat 64x31x28),0,6868,9.45,8,600
+b) No AdaptivePool (Flat 64x31x28),0,7321,3.67,0,453
+b) No AdaptivePool (Flat 64x31x28),0,7921,21.25,28,600
+b) No AdaptivePool (Flat 64x31x28),0,8455,10.16,16,534
+b) No AdaptivePool (Flat 64x31x28),0,8908,2.82,26,453
+b) No AdaptivePool (Flat 64x31x28),0,9488,-4.9,0,580
+b) No AdaptivePool (Flat 64x31x28),0,10088,32.6,0,600
+b) No AdaptivePool (Flat 64x31x28),0,10570,-7.72,0,482
+b) No AdaptivePool (Flat 64x31x28),0,11170,33.15,0,600
+b) No AdaptivePool (Flat 64x31x28),0,11723,0.52,0,553
+b) No AdaptivePool (Flat 64x31x28),0,12323,4.1,5,600
+b) No AdaptivePool (Flat 64x31x28),0,12754,-2.61,0,431
+b) No AdaptivePool (Flat 64x31x28),0,13236,9.53,0,482
+b) No AdaptivePool (Flat 64x31x28),0,13836,9.75,53,600
+b) No AdaptivePool (Flat 64x31x28),0,14401,27.55,0,565
+b) No AdaptivePool (Flat 64x31x28),0,14909,20.82,0,508
+b) No AdaptivePool (Flat 64x31x28),0,15259,2.05,0,350
+b) No AdaptivePool (Flat 64x31x28),0,15794,31.55,1,535
+b) No AdaptivePool (Flat 64x31x28),0,16347,22.87,0,553
+b) No AdaptivePool (Flat 64x31x28),0,16947,24.4,0,600
+b) No AdaptivePool (Flat 64x31x28),0,17372,6.2,0,425
+b) No AdaptivePool (Flat 64x31x28),0,17972,14.9,0,600
+b) No AdaptivePool (Flat 64x31x28),0,18531,4.21,0,559
+b) No AdaptivePool (Flat 64x31x28),0,19116,46.8,115,585
+b) No AdaptivePool (Flat 64x31x28),0,19716,12.4,6,600
+b) No AdaptivePool (Flat 64x31x28),0,20093,7.48,0,377
+b) No AdaptivePool (Flat 64x31x28),0,20693,28.85,25,600
+b) No AdaptivePool (Flat 64x31x28),0,21231,0.37,0,538
+b) No AdaptivePool (Flat 64x31x28),0,21831,38.65,0,600
+b) No AdaptivePool (Flat 64x31x28),0,22431,29.05,0,600
+b) No AdaptivePool (Flat 64x31x28),0,23017,14.09,48,586
+b) No AdaptivePool (Flat 64x31x28),0,23617,42.25,0,600
+b) No AdaptivePool (Flat 64x31x28),0,24053,4.29,10,436
+b) No AdaptivePool (Flat 64x31x28),0,24653,32.25,0,600
+b) No AdaptivePool (Flat 64x31x28),0,25139,20.69,79,486
+b) No AdaptivePool (Flat 64x31x28),0,25705,16.14,0,566
+b) No AdaptivePool (Flat 64x31x28),0,26188,28.22,49,483
+b) No AdaptivePool (Flat 64x31x28),0,26672,14.81,0,484
+b) No AdaptivePool (Flat 64x31x28),0,27201,20.56,0,529
+b) No AdaptivePool (Flat 64x31x28),0,27801,8.7,0,600
+b) No AdaptivePool (Flat 64x31x28),0,28401,36.0,80,600
+b) No AdaptivePool (Flat 64x31x28),0,28776,19.75,64,375
+b) No AdaptivePool (Flat 64x31x28),0,29320,22.71,26,544
+b) No AdaptivePool (Flat 64x31x28),0,29920,31.2,15,600
+b) No AdaptivePool (Flat 64x31x28),0,30425,3.95,130,505
+b) No AdaptivePool (Flat 64x31x28),0,30959,18.51,0,534
+b) No AdaptivePool (Flat 64x31x28),0,31491,18.53,3,532
+b) No AdaptivePool (Flat 64x31x28),0,32016,33.35,0,525
+b) No AdaptivePool (Flat 64x31x28),0,32616,26.05,0,600
+b) No AdaptivePool (Flat 64x31x28),0,33066,5.8,6,450
+b) No AdaptivePool (Flat 64x31x28),0,33463,-7.02,0,397
+b) No AdaptivePool (Flat 64x31x28),0,33935,4.38,2,472
+b) No AdaptivePool (Flat 64x31x28),0,34490,8.9,10,555
+b) No AdaptivePool (Flat 64x31x28),0,34995,2.4,0,505
+b) No AdaptivePool (Flat 64x31x28),0,35520,36.8,0,525
+b) No AdaptivePool (Flat 64x31x28),0,36120,16.9,0,600
+b) No AdaptivePool (Flat 64x31x28),0,36702,-17.82,0,582
+b) No AdaptivePool (Flat 64x31x28),0,36987,-0.85,0,285
+b) No AdaptivePool (Flat 64x31x28),0,37446,3.76,32,459
+b) No AdaptivePool (Flat 64x31x28),0,37794,0.37,11,348
+b) No AdaptivePool (Flat 64x31x28),0,38394,27.35,0,600
+b) No AdaptivePool (Flat 64x31x28),0,38922,20.02,8,528
+b) No AdaptivePool (Flat 64x31x28),0,39396,10.91,32,474
+b) No AdaptivePool (Flat 64x31x28),0,39679,3.62,76,283
+b) No AdaptivePool (Flat 64x31x28),0,40080,15.89,0,401
+b) No AdaptivePool (Flat 64x31x28),0,40680,-4.0,0,600
+b) No AdaptivePool (Flat 64x31x28),0,41082,11.93,29,402
+b) No AdaptivePool (Flat 64x31x28),0,41349,-1.52,0,267
+b) No AdaptivePool (Flat 64x31x28),0,41949,7.2,0,600
+b) No AdaptivePool (Flat 64x31x28),0,42549,18.65,0,600
+b) No AdaptivePool (Flat 64x31x28),0,43149,53.45,0,600
+b) No AdaptivePool (Flat 64x31x28),0,43749,19.8,0,600
+b) No AdaptivePool (Flat 64x31x28),0,44124,2.75,30,375
+b) No AdaptivePool (Flat 64x31x28),0,44633,-14.09,4,509
+b) No AdaptivePool (Flat 64x31x28),0,45054,-13.51,0,421
+b) No AdaptivePool (Flat 64x31x28),0,45292,-2.58,1,238
+b) No AdaptivePool (Flat 64x31x28),0,45848,40.64,0,556
+b) No AdaptivePool (Flat 64x31x28),0,46243,-1.8,0,395
+b) No AdaptivePool (Flat 64x31x28),0,46843,17.65,15,600
+b) No AdaptivePool (Flat 64x31x28),0,47443,45.0,0,600
+b) No AdaptivePool (Flat 64x31x28),0,47786,-2.68,19,343
+b) No AdaptivePool (Flat 64x31x28),0,48163,20.93,6,377
+b) No AdaptivePool (Flat 64x31x28),0,48561,6.67,83,398
+b) No AdaptivePool (Flat 64x31x28),0,49061,25.7,77,500
+b) No AdaptivePool (Flat 64x31x28),0,49592,35.39,0,531
+b) No AdaptivePool (Flat 64x31x28),0,50177,35.9,81,585
+b) No AdaptivePool (Flat 64x31x28),0,50607,24.05,9,430
+b) No AdaptivePool (Flat 64x31x28),0,51191,61.96,157,584
+b) No AdaptivePool (Flat 64x31x28),1,600,-10.7,7,600
+b) No AdaptivePool (Flat 64x31x28),1,1200,6.4,0,600
+b) No AdaptivePool (Flat 64x31x28),1,1800,-7.35,0,600
+b) No AdaptivePool (Flat 64x31x28),1,2400,-1.65,0,600
+b) No AdaptivePool (Flat 64x31x28),1,3000,-5.0,0,600
+b) No AdaptivePool (Flat 64x31x28),1,3457,-20.77,0,457
+b) No AdaptivePool (Flat 64x31x28),1,4057,-3.1,0,600
+b) No AdaptivePool (Flat 64x31x28),1,4592,3.2,0,535
+b) No AdaptivePool (Flat 64x31x28),1,5192,9.2,40,600
+b) No AdaptivePool (Flat 64x31x28),1,5792,14.8,38,600
+b) No AdaptivePool (Flat 64x31x28),1,6392,21.05,0,600
+b) No AdaptivePool (Flat 64x31x28),1,6735,-10.93,0,343
+b) No AdaptivePool (Flat 64x31x28),1,7335,13.1,0,600
+b) No AdaptivePool (Flat 64x31x28),1,7935,-8.1,21,600
+b) No AdaptivePool (Flat 64x31x28),1,8392,-3.12,10,457
+b) No AdaptivePool (Flat 64x31x28),1,8850,-16.33,0,458
+b) No AdaptivePool (Flat 64x31x28),1,9191,-15.21,0,341
+b) No AdaptivePool (Flat 64x31x28),1,9777,4.74,0,586
+b) No AdaptivePool (Flat 64x31x28),1,10377,2.9,55,600
+b) No AdaptivePool (Flat 64x31x28),1,10782,-14.5,0,405
+b) No AdaptivePool (Flat 64x31x28),1,11382,26.6,31,600
+b) No AdaptivePool (Flat 64x31x28),1,11915,-0.63,0,533
+b) No AdaptivePool (Flat 64x31x28),1,12473,-2.38,0,558
+b) No AdaptivePool (Flat 64x31x28),1,13049,-10.41,0,576
+b) No AdaptivePool (Flat 64x31x28),1,13604,3.55,0,555
+b) No AdaptivePool (Flat 64x31x28),1,14192,3.92,0,588
+b) No AdaptivePool (Flat 64x31x28),1,14614,7.23,21,422
+b) No AdaptivePool (Flat 64x31x28),1,15011,10.68,30,397
+b) No AdaptivePool (Flat 64x31x28),1,15544,0.87,0,533
+b) No AdaptivePool (Flat 64x31x28),1,16051,-4.22,0,507
+b) No AdaptivePool (Flat 64x31x28),1,16475,12.16,0,424
+b) No AdaptivePool (Flat 64x31x28),1,16931,-4.66,32,456
+b) No AdaptivePool (Flat 64x31x28),1,17388,8.68,0,457
+b) No AdaptivePool (Flat 64x31x28),1,17872,7.61,31,484
+b) No AdaptivePool (Flat 64x31x28),1,18300,-7.43,0,428
+b) No AdaptivePool (Flat 64x31x28),1,18738,9.27,0,438
+b) No AdaptivePool (Flat 64x31x28),1,19216,12.57,0,478
+b) No AdaptivePool (Flat 64x31x28),1,19721,-6.75,0,505
+b) No AdaptivePool (Flat 64x31x28),1,20071,4.0,0,350
+b) No AdaptivePool (Flat 64x31x28),1,20671,48.95,172,600
+b) No AdaptivePool (Flat 64x31x28),1,21015,20.36,55,344
+b) No AdaptivePool (Flat 64x31x28),1,21495,9.3,0,480
+b) No AdaptivePool (Flat 64x31x28),1,21948,42.17,3,453
+b) No AdaptivePool (Flat 64x31x28),1,22548,36.85,0,600
+b) No AdaptivePool (Flat 64x31x28),1,22970,18.88,0,422
+b) No AdaptivePool (Flat 64x31x28),1,23399,5.56,0,429
+b) No AdaptivePool (Flat 64x31x28),1,23777,3.42,0,378
+b) No AdaptivePool (Flat 64x31x28),1,24125,24.02,328,348
+b) No AdaptivePool (Flat 64x31x28),1,24572,32.68,68,447
+b) No AdaptivePool (Flat 64x31x28),1,24970,-0.63,0,398
+b) No AdaptivePool (Flat 64x31x28),1,25308,-7.58,0,338
+b) No AdaptivePool (Flat 64x31x28),1,25710,-14.32,1,402
+b) No AdaptivePool (Flat 64x31x28),1,26245,15.75,0,535
+b) No AdaptivePool (Flat 64x31x28),1,26750,1.55,0,505
+b) No AdaptivePool (Flat 64x31x28),1,27142,-7.32,0,392
+b) No AdaptivePool (Flat 64x31x28),1,27742,-9.2,24,600
+b) No AdaptivePool (Flat 64x31x28),1,28225,9.27,0,483
+b) No AdaptivePool (Flat 64x31x28),1,28774,35.46,0,549
+b) No AdaptivePool (Flat 64x31x28),1,29277,23.12,0,503
+b) No AdaptivePool (Flat 64x31x28),1,29807,0.65,0,530
+b) No AdaptivePool (Flat 64x31x28),1,30103,5.14,64,296
+b) No AdaptivePool (Flat 64x31x28),1,30469,9.69,0,366
+b) No AdaptivePool (Flat 64x31x28),1,30928,47.46,44,459
+b) No AdaptivePool (Flat 64x31x28),1,31479,25.34,82,551
+b) No AdaptivePool (Flat 64x31x28),1,31821,5.13,0,342
+b) No AdaptivePool (Flat 64x31x28),1,32189,14.62,0,368
+b) No AdaptivePool (Flat 64x31x28),1,32593,5.01,50,404
+b) No AdaptivePool (Flat 64x31x28),1,33126,-4.98,0,533
+b) No AdaptivePool (Flat 64x31x28),1,33585,8.06,0,459
+b) No AdaptivePool (Flat 64x31x28),1,33984,-6.89,0,399
+b) No AdaptivePool (Flat 64x31x28),1,34410,35.94,15,426
+b) No AdaptivePool (Flat 64x31x28),1,34814,25.11,33,404
+b) No AdaptivePool (Flat 64x31x28),1,35117,3.77,32,303
+b) No AdaptivePool (Flat 64x31x28),1,35650,28.57,93,533
+b) No AdaptivePool (Flat 64x31x28),1,36197,25.98,0,547
+b) No AdaptivePool (Flat 64x31x28),1,36625,43.47,201,428
+b) No AdaptivePool (Flat 64x31x28),1,36970,17.05,146,345
+b) No AdaptivePool (Flat 64x31x28),1,37263,7.22,41,293
+b) No AdaptivePool (Flat 64x31x28),1,37763,16.85,53,500
+b) No AdaptivePool (Flat 64x31x28),1,38135,-1.92,6,372
+b) No AdaptivePool (Flat 64x31x28),1,38554,26.61,0,419
+b) No AdaptivePool (Flat 64x31x28),1,39056,11.28,0,502
+b) No AdaptivePool (Flat 64x31x28),1,39484,7.52,0,428
+b) No AdaptivePool (Flat 64x31x28),1,39895,18.74,0,411
+b) No AdaptivePool (Flat 64x31x28),1,40485,13.35,0,590
+b) No AdaptivePool (Flat 64x31x28),1,40938,22.02,74,453
+b) No AdaptivePool (Flat 64x31x28),1,41267,6.51,0,329
+b) No AdaptivePool (Flat 64x31x28),1,41829,13.88,9,562
+b) No AdaptivePool (Flat 64x31x28),1,42429,29.65,0,600
+b) No AdaptivePool (Flat 64x31x28),1,42849,29.05,24,420
+b) No AdaptivePool (Flat 64x31x28),1,43449,47.5,0,600
+b) No AdaptivePool (Flat 64x31x28),1,44049,42.45,1,600
+b) No AdaptivePool (Flat 64x31x28),1,44578,31.26,0,529
+b) No AdaptivePool (Flat 64x31x28),1,45178,32.9,66,600
+b) No AdaptivePool (Flat 64x31x28),1,45778,37.25,147,600
+b) No AdaptivePool (Flat 64x31x28),1,46378,9.4,0,600
+b) No AdaptivePool (Flat 64x31x28),1,46978,5.5,0,600
+b) No AdaptivePool (Flat 64x31x28),1,47372,8.26,0,394
+b) No AdaptivePool (Flat 64x31x28),1,47972,25.65,23,600
+b) No AdaptivePool (Flat 64x31x28),1,48572,21.3,1,600
+b) No AdaptivePool (Flat 64x31x28),1,49058,21.09,0,486
+b) No AdaptivePool (Flat 64x31x28),1,49658,35.7,91,600
+b) No AdaptivePool (Flat 64x31x28),1,50258,18.05,60,600
+b) No AdaptivePool (Flat 64x31x28),1,50630,21.33,56,372
+b) No AdaptivePool (Flat 64x31x28),1,51112,26.13,9,482
+b) No AdaptivePool (Flat 64x31x28),2,600,-4.6,0,600
+b) No AdaptivePool (Flat 64x31x28),2,1200,26.2,0,600
+b) No AdaptivePool (Flat 64x31x28),2,1800,2.15,0,600
+b) No AdaptivePool (Flat 64x31x28),2,2400,6.45,0,600
+b) No AdaptivePool (Flat 64x31x28),2,3000,9.8,0,600
+b) No AdaptivePool (Flat 64x31x28),2,3429,-22.89,0,429
+b) No AdaptivePool (Flat 64x31x28),2,4029,-10.5,0,600
+b) No AdaptivePool (Flat 64x31x28),2,4540,7.14,0,511
+b) No AdaptivePool (Flat 64x31x28),2,5100,-8.5,0,560
+b) No AdaptivePool (Flat 64x31x28),2,5700,4.7,30,600
+b) No AdaptivePool (Flat 64x31x28),2,6290,-10.5,0,590
+b) No AdaptivePool (Flat 64x31x28),2,6571,-9.81,21,281
+b) No AdaptivePool (Flat 64x31x28),2,7171,37.35,91,600
+b) No AdaptivePool (Flat 64x31x28),2,7727,-2.01,0,556
+b) No AdaptivePool (Flat 64x31x28),2,8327,7.65,0,600
+b) No AdaptivePool (Flat 64x31x28),2,8912,11.65,0,585
+b) No AdaptivePool (Flat 64x31x28),2,9512,48.4,35,600
+b) No AdaptivePool (Flat 64x31x28),2,9939,18.68,0,427
+b) No AdaptivePool (Flat 64x31x28),2,10479,7.35,0,540
+b) No AdaptivePool (Flat 64x31x28),2,11079,2.1,8,600
+b) No AdaptivePool (Flat 64x31x28),2,11454,0.9,0,375
+b) No AdaptivePool (Flat 64x31x28),2,12054,-10.85,0,600
+b) No AdaptivePool (Flat 64x31x28),2,12476,29.68,96,422
+b) No AdaptivePool (Flat 64x31x28),2,12768,-19.17,0,292
+b) No AdaptivePool (Flat 64x31x28),2,13368,2.5,17,600
+b) No AdaptivePool (Flat 64x31x28),2,13797,7.46,0,429
+b) No AdaptivePool (Flat 64x31x28),2,14397,46.0,142,600
+b) No AdaptivePool (Flat 64x31x28),2,14962,20.65,28,565
+b) No AdaptivePool (Flat 64x31x28),2,15442,-10.65,52,480
+b) No AdaptivePool (Flat 64x31x28),2,15951,7.56,0,509
+b) No AdaptivePool (Flat 64x31x28),2,16212,25.74,153,261
+b) No AdaptivePool (Flat 64x31x28),2,16812,11.9,32,600
+b) No AdaptivePool (Flat 64x31x28),2,17129,-7.92,0,317
+b) No AdaptivePool (Flat 64x31x28),2,17658,2.86,15,529
+b) No AdaptivePool (Flat 64x31x28),2,18133,7.1,0,475
+b) No AdaptivePool (Flat 64x31x28),2,18631,17.67,0,498
+b) No AdaptivePool (Flat 64x31x28),2,18951,-10.35,0,320
+b) No AdaptivePool (Flat 64x31x28),2,19465,14.51,52,514
+b) No AdaptivePool (Flat 64x31x28),2,19918,17.97,66,453
+b) No AdaptivePool (Flat 64x31x28),2,20518,41.6,0,600
+b) No AdaptivePool (Flat 64x31x28),2,20935,15.88,43,417
+b) No AdaptivePool (Flat 64x31x28),2,21535,13.45,0,600
+b) No AdaptivePool (Flat 64x31x28),2,22135,26.0,7,600
+b) No AdaptivePool (Flat 64x31x28),2,22631,-6.16,0,496
+b) No AdaptivePool (Flat 64x31x28),2,23103,40.63,77,472
+b) No AdaptivePool (Flat 64x31x28),2,23503,-12.7,0,400
+b) No AdaptivePool (Flat 64x31x28),2,24083,22.35,0,580
+b) No AdaptivePool (Flat 64x31x28),2,24671,-14.08,3,588
+b) No AdaptivePool (Flat 64x31x28),2,24994,15.77,16,323
+b) No AdaptivePool (Flat 64x31x28),2,25476,20.83,0,482
+b) No AdaptivePool (Flat 64x31x28),2,26076,48.05,0,600
+b) No AdaptivePool (Flat 64x31x28),2,26582,17.29,0,506
+b) No AdaptivePool (Flat 64x31x28),2,26981,16.56,40,399
+b) No AdaptivePool (Flat 64x31x28),2,27375,-6.54,0,394
+b) No AdaptivePool (Flat 64x31x28),2,27694,17.16,42,319
+b) No AdaptivePool (Flat 64x31x28),2,28294,17.75,0,600
+b) No AdaptivePool (Flat 64x31x28),2,28588,7.26,1,294
+b) No AdaptivePool (Flat 64x31x28),2,29044,-4.41,0,456
+b) No AdaptivePool (Flat 64x31x28),2,29573,34.91,0,529
+b) No AdaptivePool (Flat 64x31x28),2,29976,28.92,7,403
+b) No AdaptivePool (Flat 64x31x28),2,30379,32.07,2,403
+b) No AdaptivePool (Flat 64x31x28),2,30862,18.12,56,483
+b) No AdaptivePool (Flat 64x31x28),2,31266,22.81,28,404
+b) No AdaptivePool (Flat 64x31x28),2,31587,22.34,56,321
+b) No AdaptivePool (Flat 64x31x28),2,32045,14.92,37,458
+b) No AdaptivePool (Flat 64x31x28),2,32522,30.68,64,477
+b) No AdaptivePool (Flat 64x31x28),2,33122,31.25,0,600
+b) No AdaptivePool (Flat 64x31x28),2,33499,7.23,0,377
+b) No AdaptivePool (Flat 64x31x28),2,33960,7.64,39,461
+b) No AdaptivePool (Flat 64x31x28),2,34501,-5.66,0,541
+b) No AdaptivePool (Flat 64x31x28),2,34825,0.06,21,324
+b) No AdaptivePool (Flat 64x31x28),2,35094,-17.34,0,269
+b) No AdaptivePool (Flat 64x31x28),2,35565,16.54,0,471
+b) No AdaptivePool (Flat 64x31x28),2,35967,26.03,29,402
+b) No AdaptivePool (Flat 64x31x28),2,36368,-3.71,0,401
+b) No AdaptivePool (Flat 64x31x28),2,36968,11.9,0,600
+b) No AdaptivePool (Flat 64x31x28),2,37568,23.8,0,600
+b) No AdaptivePool (Flat 64x31x28),2,37916,7.87,47,348
+b) No AdaptivePool (Flat 64x31x28),2,38337,24.59,13,421
+b) No AdaptivePool (Flat 64x31x28),2,38820,11.07,0,483
+b) No AdaptivePool (Flat 64x31x28),2,39263,19.72,0,443
+b) No AdaptivePool (Flat 64x31x28),2,39665,-1.47,0,402
+b) No AdaptivePool (Flat 64x31x28),2,40265,28.5,86,600
+b) No AdaptivePool (Flat 64x31x28),2,40865,50.8,0,600
+b) No AdaptivePool (Flat 64x31x28),2,41427,62.98,22,562
+b) No AdaptivePool (Flat 64x31x28),2,42027,26.2,0,600
+b) No AdaptivePool (Flat 64x31x28),2,42365,3.37,0,338
+b) No AdaptivePool (Flat 64x31x28),2,42965,-20.3,0,600
+b) No AdaptivePool (Flat 64x31x28),2,43551,28.29,0,586
+b) No AdaptivePool (Flat 64x31x28),2,44057,6.69,18,506
+b) No AdaptivePool (Flat 64x31x28),2,44558,7.34,0,501
+b) No AdaptivePool (Flat 64x31x28),2,45158,7.65,0,600
+b) No AdaptivePool (Flat 64x31x28),2,45758,44.9,0,600
+b) No AdaptivePool (Flat 64x31x28),2,46134,-3.51,0,376
+b) No AdaptivePool (Flat 64x31x28),2,46734,18.05,0,600
+b) No AdaptivePool (Flat 64x31x28),2,47334,7.95,0,600
+b) No AdaptivePool (Flat 64x31x28),2,47919,11.45,0,585
+b) No AdaptivePool (Flat 64x31x28),2,48519,10.5,0,600
+b) No AdaptivePool (Flat 64x31x28),2,49119,28.1,0,600
+b) No AdaptivePool (Flat 64x31x28),2,49460,-5.66,0,341
+b) No AdaptivePool (Flat 64x31x28),2,50060,21.7,0,600
+b) No AdaptivePool (Flat 64x31x28),2,50660,18.7,0,600
+c) 15x15 Pretrained Transfer (L5->L6),0,600,34.95,0,600
+c) 15x15 Pretrained Transfer (L5->L6),0,975,37.4,153,375
+c) 15x15 Pretrained Transfer (L5->L6),0,1509,18.71,147,534
+c) 15x15 Pretrained Transfer (L5->L6),0,1932,37.52,85,423
+c) 15x15 Pretrained Transfer (L5->L6),0,2384,11.18,0,452
+c) 15x15 Pretrained Transfer (L5->L6),0,2834,59.5,295,450
+c) 15x15 Pretrained Transfer (L5->L6),0,3130,23.09,65,296
+c) 15x15 Pretrained Transfer (L5->L6),0,3559,61.36,193,429
+c) 15x15 Pretrained Transfer (L5->L6),0,4152,45.92,54,593
+c) 15x15 Pretrained Transfer (L5->L6),0,4492,35.55,61,340
+c) 15x15 Pretrained Transfer (L5->L6),0,4939,29.78,0,447
+c) 15x15 Pretrained Transfer (L5->L6),0,5470,52.64,45,531
+c) 15x15 Pretrained Transfer (L5->L6),0,5895,17.1,0,425
+c) 15x15 Pretrained Transfer (L5->L6),0,6291,57.29,164,396
+c) 15x15 Pretrained Transfer (L5->L6),0,6578,38.78,179,287
+c) 15x15 Pretrained Transfer (L5->L6),0,7055,70.98,153,477
+c) 15x15 Pretrained Transfer (L5->L6),0,7506,44.29,0,451
+c) 15x15 Pretrained Transfer (L5->L6),0,7828,51.73,256,322
+c) 15x15 Pretrained Transfer (L5->L6),0,8290,39.63,0,462
+c) 15x15 Pretrained Transfer (L5->L6),0,8655,70.0,361,365
+c) 15x15 Pretrained Transfer (L5->L6),0,9211,36.44,0,556
+c) 15x15 Pretrained Transfer (L5->L6),0,9631,44.5,154,420
+c) 15x15 Pretrained Transfer (L5->L6),0,10231,52.1,0,600
+c) 15x15 Pretrained Transfer (L5->L6),0,10684,70.97,340,453
+c) 15x15 Pretrained Transfer (L5->L6),0,11057,27.37,99,373
+c) 15x15 Pretrained Transfer (L5->L6),0,11407,36.25,10,350
+c) 15x15 Pretrained Transfer (L5->L6),0,11906,0.26,0,499
+c) 15x15 Pretrained Transfer (L5->L6),0,12220,33.76,22,314
+c) 15x15 Pretrained Transfer (L5->L6),0,12561,49.09,281,341
+c) 15x15 Pretrained Transfer (L5->L6),0,12964,69.52,372,403
+c) 15x15 Pretrained Transfer (L5->L6),0,13396,76.68,258,432
+c) 15x15 Pretrained Transfer (L5->L6),0,13816,73.0,241,420
+c) 15x15 Pretrained Transfer (L5->L6),0,14259,66.02,125,443
+c) 15x15 Pretrained Transfer (L5->L6),0,14581,68.48,476,322
+c) 15x15 Pretrained Transfer (L5->L6),0,14843,56.03,434,262
+c) 15x15 Pretrained Transfer (L5->L6),0,15292,87.56,356,449
+c) 15x15 Pretrained Transfer (L5->L6),0,15699,81.03,547,407
+c) 15x15 Pretrained Transfer (L5->L6),0,16031,63.83,474,332
+c) 15x15 Pretrained Transfer (L5->L6),0,16289,75.42,742,258
+c) 15x15 Pretrained Transfer (L5->L6),0,16516,48.73,433,227
+c) 15x15 Pretrained Transfer (L5->L6),0,16963,90.58,505,447
+c) 15x15 Pretrained Transfer (L5->L6),0,17359,90.04,644,396
+c) 15x15 Pretrained Transfer (L5->L6),0,17680,69.74,437,321
+c) 15x15 Pretrained Transfer (L5->L6),0,18214,48.01,13,534
+c) 15x15 Pretrained Transfer (L5->L6),0,18635,93.84,591,421
+c) 15x15 Pretrained Transfer (L5->L6),0,19051,83.29,382,416
+c) 15x15 Pretrained Transfer (L5->L6),0,19468,68.48,299,417
+c) 15x15 Pretrained Transfer (L5->L6),0,19754,79.64,614,286
+c) 15x15 Pretrained Transfer (L5->L6),0,20098,93.66,690,344
+c) 15x15 Pretrained Transfer (L5->L6),0,20415,73.23,519,317
+c) 15x15 Pretrained Transfer (L5->L6),0,20784,78.81,441,369
+c) 15x15 Pretrained Transfer (L5->L6),0,21267,96.22,469,483
+c) 15x15 Pretrained Transfer (L5->L6),0,21684,77.58,453,417
+c) 15x15 Pretrained Transfer (L5->L6),0,22001,86.58,633,317
+c) 15x15 Pretrained Transfer (L5->L6),0,22355,73.01,428,354
+c) 15x15 Pretrained Transfer (L5->L6),0,22777,105.38,692,422
+c) 15x15 Pretrained Transfer (L5->L6),0,23123,87.79,604,346
+c) 15x15 Pretrained Transfer (L5->L6),0,23463,71.7,444,340
+c) 15x15 Pretrained Transfer (L5->L6),0,23843,54.7,160,380
+c) 15x15 Pretrained Transfer (L5->L6),0,24257,91.06,514,414
+c) 15x15 Pretrained Transfer (L5->L6),0,24722,92.4,477,465
+c) 15x15 Pretrained Transfer (L5->L6),0,25091,82.21,517,369
+c) 15x15 Pretrained Transfer (L5->L6),0,25374,75.12,615,283
+c) 15x15 Pretrained Transfer (L5->L6),0,25824,59.55,72,450
+c) 15x15 Pretrained Transfer (L5->L6),0,26138,75.96,540,314
+c) 15x15 Pretrained Transfer (L5->L6),0,26390,62.43,486,252
+c) 15x15 Pretrained Transfer (L5->L6),0,26786,89.04,634,396
+c) 15x15 Pretrained Transfer (L5->L6),0,27203,86.18,597,417
+c) 15x15 Pretrained Transfer (L5->L6),0,27648,76.65,309,445
+c) 15x15 Pretrained Transfer (L5->L6),0,27992,74.01,504,344
+c) 15x15 Pretrained Transfer (L5->L6),0,28329,69.73,457,337
+c) 15x15 Pretrained Transfer (L5->L6),0,28642,46.52,233,313
+c) 15x15 Pretrained Transfer (L5->L6),0,29035,98.32,637,393
+c) 15x15 Pretrained Transfer (L5->L6),0,29356,111.79,1019,321
+c) 15x15 Pretrained Transfer (L5->L6),0,29591,99.9,1045,235
+c) 15x15 Pretrained Transfer (L5->L6),0,30146,80.7,225,555
+c) 15x15 Pretrained Transfer (L5->L6),0,30511,65.55,363,365
+c) 15x15 Pretrained Transfer (L5->L6),0,30770,57.71,565,259
+c) 15x15 Pretrained Transfer (L5->L6),0,30972,66.38,674,202
+c) 15x15 Pretrained Transfer (L5->L6),0,31479,94.08,339,507
+c) 15x15 Pretrained Transfer (L5->L6),0,31823,69.51,444,344
+c) 15x15 Pretrained Transfer (L5->L6),0,32170,107.08,975,347
+c) 15x15 Pretrained Transfer (L5->L6),0,32558,74.12,392,388
+c) 15x15 Pretrained Transfer (L5->L6),0,32847,72.76,577,289
+c) 15x15 Pretrained Transfer (L5->L6),0,33101,69.16,574,254
+c) 15x15 Pretrained Transfer (L5->L6),0,33488,86.63,533,387
+c) 15x15 Pretrained Transfer (L5->L6),0,33753,77.55,663,265
+c) 15x15 Pretrained Transfer (L5->L6),0,33994,46.99,385,241
+c) 15x15 Pretrained Transfer (L5->L6),0,34245,85.74,759,251
+c) 15x15 Pretrained Transfer (L5->L6),0,34688,66.62,209,443
+c) 15x15 Pretrained Transfer (L5->L6),0,35288,101.35,304,600
+c) 15x15 Pretrained Transfer (L5->L6),0,35576,65.77,478,288
+c) 15x15 Pretrained Transfer (L5->L6),0,35945,72.46,397,369
+c) 15x15 Pretrained Transfer (L5->L6),0,36288,53.67,231,343
+c) 15x15 Pretrained Transfer (L5->L6),0,36547,52.61,419,259
+c) 15x15 Pretrained Transfer (L5->L6),0,36946,66.16,307,399
+c) 15x15 Pretrained Transfer (L5->L6),0,37298,52.38,204,352
+c) 15x15 Pretrained Transfer (L5->L6),0,37768,89.5,548,470
+c) 15x15 Pretrained Transfer (L5->L6),0,38036,80.22,708,268
+c) 15x15 Pretrained Transfer (L5->L6),0,38379,61.17,381,343
+c) 15x15 Pretrained Transfer (L5->L6),0,38793,77.46,490,414
+c) 15x15 Pretrained Transfer (L5->L6),0,39049,70.49,596,256
+c) 15x15 Pretrained Transfer (L5->L6),0,39445,80.24,452,396
+c) 15x15 Pretrained Transfer (L5->L6),0,40045,96.65,196,600
+c) 15x15 Pretrained Transfer (L5->L6),0,40416,80.99,527,371
+c) 15x15 Pretrained Transfer (L5->L6),0,40842,89.59,508,426
+c) 15x15 Pretrained Transfer (L5->L6),0,41180,74.92,514,338
+c) 15x15 Pretrained Transfer (L5->L6),0,41541,63.99,303,361
+c) 15x15 Pretrained Transfer (L5->L6),0,41853,71.28,564,312
+c) 15x15 Pretrained Transfer (L5->L6),0,42161,69.07,538,308
+c) 15x15 Pretrained Transfer (L5->L6),0,42691,117.75,642,530
+c) 15x15 Pretrained Transfer (L5->L6),0,43085,80.81,476,394
+c) 15x15 Pretrained Transfer (L5->L6),0,43341,53.34,450,256
+c) 15x15 Pretrained Transfer (L5->L6),0,43654,90.22,721,313
+c) 15x15 Pretrained Transfer (L5->L6),0,43926,55.28,428,272
+c) 15x15 Pretrained Transfer (L5->L6),0,44245,77.11,653,319
+c) 15x15 Pretrained Transfer (L5->L6),0,44699,83.91,294,454
+c) 15x15 Pretrained Transfer (L5->L6),0,45150,95.24,509,451
+c) 15x15 Pretrained Transfer (L5->L6),0,45571,97.09,601,421
+c) 15x15 Pretrained Transfer (L5->L6),0,46080,80.96,293,509
+c) 15x15 Pretrained Transfer (L5->L6),0,46344,76.41,718,264
+c) 15x15 Pretrained Transfer (L5->L6),0,46869,109.1,739,525
+c) 15x15 Pretrained Transfer (L5->L6),0,47291,81.23,446,422
+c) 15x15 Pretrained Transfer (L5->L6),0,47581,67.9,532,290
+c) 15x15 Pretrained Transfer (L5->L6),0,47943,88.18,640,362
+c) 15x15 Pretrained Transfer (L5->L6),0,48317,73.86,510,374
+c) 15x15 Pretrained Transfer (L5->L6),0,48626,98.76,795,309
+c) 15x15 Pretrained Transfer (L5->L6),0,48884,78.52,676,258
+c) 15x15 Pretrained Transfer (L5->L6),0,49303,97.61,593,419
+c) 15x15 Pretrained Transfer (L5->L6),0,49674,93.74,587,371
+c) 15x15 Pretrained Transfer (L5->L6),0,50062,86.72,566,388
+c) 15x15 Pretrained Transfer (L5->L6),0,50426,90.46,640,364
+c) 15x15 Pretrained Transfer (L5->L6),0,50873,115.53,753,447
+c) 15x15 Pretrained Transfer (L5->L6),1,479,88.66,352,479
+c) 15x15 Pretrained Transfer (L5->L6),1,1079,83.0,18,600
+c) 15x15 Pretrained Transfer (L5->L6),1,1578,40.61,9,499
+c) 15x15 Pretrained Transfer (L5->L6),1,2003,31.25,65,425
+c) 15x15 Pretrained Transfer (L5->L6),1,2342,55.31,309,339
+c) 15x15 Pretrained Transfer (L5->L6),1,2942,58.55,0,600
+c) 15x15 Pretrained Transfer (L5->L6),1,3542,53.45,112,600
+c) 15x15 Pretrained Transfer (L5->L6),1,4023,65.14,482,481
+c) 15x15 Pretrained Transfer (L5->L6),1,4623,28.2,83,600
+c) 15x15 Pretrained Transfer (L5->L6),1,4972,48.61,183,349
+c) 15x15 Pretrained Transfer (L5->L6),1,5396,79.41,532,424
+c) 15x15 Pretrained Transfer (L5->L6),1,5814,51.47,232,418
+c) 15x15 Pretrained Transfer (L5->L6),1,6211,45.63,57,397
+c) 15x15 Pretrained Transfer (L5->L6),1,6606,71.05,421,395
+c) 15x15 Pretrained Transfer (L5->L6),1,7035,67.21,244,429
+c) 15x15 Pretrained Transfer (L5->L6),1,7387,65.98,388,352
+c) 15x15 Pretrained Transfer (L5->L6),1,7761,81.71,494,374
+c) 15x15 Pretrained Transfer (L5->L6),1,8111,56.0,290,350
+c) 15x15 Pretrained Transfer (L5->L6),1,8492,84.79,493,381
+c) 15x15 Pretrained Transfer (L5->L6),1,8812,70.3,460,320
+c) 15x15 Pretrained Transfer (L5->L6),1,9160,77.52,522,348
+c) 15x15 Pretrained Transfer (L5->L6),1,9496,80.54,533,336
+c) 15x15 Pretrained Transfer (L5->L6),1,9893,48.93,273,397
+c) 15x15 Pretrained Transfer (L5->L6),1,10231,62.72,398,338
+c) 15x15 Pretrained Transfer (L5->L6),1,10544,57.32,365,313
+c) 15x15 Pretrained Transfer (L5->L6),1,10808,56.26,442,264
+c) 15x15 Pretrained Transfer (L5->L6),1,11142,87.96,618,334
+c) 15x15 Pretrained Transfer (L5->L6),1,11547,62.7,318,405
+c) 15x15 Pretrained Transfer (L5->L6),1,11778,67.89,627,231
+c) 15x15 Pretrained Transfer (L5->L6),1,12079,65.24,479,301
+c) 15x15 Pretrained Transfer (L5->L6),1,12467,92.52,588,388
+c) 15x15 Pretrained Transfer (L5->L6),1,12838,75.99,577,371
+c) 15x15 Pretrained Transfer (L5->L6),1,13185,57.63,297,347
+c) 15x15 Pretrained Transfer (L5->L6),1,13553,70.47,354,368
+c) 15x15 Pretrained Transfer (L5->L6),1,14020,89.88,627,467
+c) 15x15 Pretrained Transfer (L5->L6),1,14474,58.01,101,454
+c) 15x15 Pretrained Transfer (L5->L6),1,14883,72.96,363,409
+c) 15x15 Pretrained Transfer (L5->L6),1,15229,62.94,330,346
+c) 15x15 Pretrained Transfer (L5->L6),1,15620,62.59,259,391
+c) 15x15 Pretrained Transfer (L5->L6),1,15905,75.95,587,285
+c) 15x15 Pretrained Transfer (L5->L6),1,16235,85.85,626,330
+c) 15x15 Pretrained Transfer (L5->L6),1,16632,84.58,505,397
+c) 15x15 Pretrained Transfer (L5->L6),1,16969,52.53,279,337
+c) 15x15 Pretrained Transfer (L5->L6),1,17452,61.87,115,483
+c) 15x15 Pretrained Transfer (L5->L6),1,17819,83.78,551,367
+c) 15x15 Pretrained Transfer (L5->L6),1,18247,32.77,0,428
+c) 15x15 Pretrained Transfer (L5->L6),1,18729,81.43,328,482
+c) 15x15 Pretrained Transfer (L5->L6),1,19070,89.94,663,341
+c) 15x15 Pretrained Transfer (L5->L6),1,19402,69.48,450,332
+c) 15x15 Pretrained Transfer (L5->L6),1,19691,82.06,679,289
+c) 15x15 Pretrained Transfer (L5->L6),1,20060,84.21,537,369
+c) 15x15 Pretrained Transfer (L5->L6),1,20367,56.03,377,307
+c) 15x15 Pretrained Transfer (L5->L6),1,20844,50.43,51,477
+c) 15x15 Pretrained Transfer (L5->L6),1,21322,79.52,344,478
+c) 15x15 Pretrained Transfer (L5->L6),1,21691,55.91,275,369
+c) 15x15 Pretrained Transfer (L5->L6),1,22052,71.79,465,361
+c) 15x15 Pretrained Transfer (L5->L6),1,22611,25.46,0,559
+c) 15x15 Pretrained Transfer (L5->L6),1,22841,86.2,820,230
+c) 15x15 Pretrained Transfer (L5->L6),1,23321,108.1,686,480
+c) 15x15 Pretrained Transfer (L5->L6),1,23611,92.75,876,290
+c) 15x15 Pretrained Transfer (L5->L6),1,23957,73.49,512,346
+c) 15x15 Pretrained Transfer (L5->L6),1,24300,99.62,749,343
+c) 15x15 Pretrained Transfer (L5->L6),1,24592,84.78,696,292
+c) 15x15 Pretrained Transfer (L5->L6),1,24881,48.96,315,289
+c) 15x15 Pretrained Transfer (L5->L6),1,25308,66.13,329,427
+c) 15x15 Pretrained Transfer (L5->L6),1,25570,96.48,982,262
+c) 15x15 Pretrained Transfer (L5->L6),1,25945,98.05,767,375
+c) 15x15 Pretrained Transfer (L5->L6),1,26336,85.14,531,391
+c) 15x15 Pretrained Transfer (L5->L6),1,26662,87.34,728,326
+c) 15x15 Pretrained Transfer (L5->L6),1,27164,59.73,108,502
+c) 15x15 Pretrained Transfer (L5->L6),1,27499,76.55,521,335
+c) 15x15 Pretrained Transfer (L5->L6),1,27784,92.9,815,285
+c) 15x15 Pretrained Transfer (L5->L6),1,28185,93.19,577,401
+c) 15x15 Pretrained Transfer (L5->L6),1,28679,92.56,406,494
+c) 15x15 Pretrained Transfer (L5->L6),1,29157,84.72,372,478
+c) 15x15 Pretrained Transfer (L5->L6),1,29651,101.96,542,494
+c) 15x15 Pretrained Transfer (L5->L6),1,29986,94.1,713,335
+c) 15x15 Pretrained Transfer (L5->L6),1,30265,84.01,703,279
+c) 15x15 Pretrained Transfer (L5->L6),1,30578,64.37,407,313
+c) 15x15 Pretrained Transfer (L5->L6),1,30916,82.72,586,338
+c) 15x15 Pretrained Transfer (L5->L6),1,31198,84.83,704,282
+c) 15x15 Pretrained Transfer (L5->L6),1,31568,57.5,308,370
+c) 15x15 Pretrained Transfer (L5->L6),1,31890,91.58,710,322
+c) 15x15 Pretrained Transfer (L5->L6),1,32447,61.88,0,557
+c) 15x15 Pretrained Transfer (L5->L6),1,32894,76.73,281,447
+c) 15x15 Pretrained Transfer (L5->L6),1,33322,66.22,232,428
+c) 15x15 Pretrained Transfer (L5->L6),1,33685,91.17,609,363
+c) 15x15 Pretrained Transfer (L5->L6),1,34031,90.74,662,346
+c) 15x15 Pretrained Transfer (L5->L6),1,34375,70.96,442,344
+c) 15x15 Pretrained Transfer (L5->L6),1,34581,79.09,790,206
+c) 15x15 Pretrained Transfer (L5->L6),1,35025,92.26,454,444
+c) 15x15 Pretrained Transfer (L5->L6),1,35419,101.81,686,394
+c) 15x15 Pretrained Transfer (L5->L6),1,35784,67.1,365,365
+c) 15x15 Pretrained Transfer (L5->L6),1,36022,83.97,786,238
+c) 15x15 Pretrained Transfer (L5->L6),1,36415,57.07,247,393
+c) 15x15 Pretrained Transfer (L5->L6),1,36705,65.8,478,290
+c) 15x15 Pretrained Transfer (L5->L6),1,37023,76.32,552,318
+c) 15x15 Pretrained Transfer (L5->L6),1,37337,87.86,656,314
+c) 15x15 Pretrained Transfer (L5->L6),1,37777,90.8,428,440
+c) 15x15 Pretrained Transfer (L5->L6),1,38120,90.97,643,343
+c) 15x15 Pretrained Transfer (L5->L6),1,38492,67.48,316,372
+c) 15x15 Pretrained Transfer (L5->L6),1,38828,82.44,606,336
+c) 15x15 Pretrained Transfer (L5->L6),1,39221,71.87,459,393
+c) 15x15 Pretrained Transfer (L5->L6),1,39465,89.16,840,244
+c) 15x15 Pretrained Transfer (L5->L6),1,39857,60.58,298,392
+c) 15x15 Pretrained Transfer (L5->L6),1,40169,75.33,576,312
+c) 15x15 Pretrained Transfer (L5->L6),1,40618,130.51,1001,449
+c) 15x15 Pretrained Transfer (L5->L6),1,40965,88.43,659,347
+c) 15x15 Pretrained Transfer (L5->L6),1,41303,97.42,754,338
+c) 15x15 Pretrained Transfer (L5->L6),1,41746,105.32,647,443
+c) 15x15 Pretrained Transfer (L5->L6),1,42112,79.99,520,366
+c) 15x15 Pretrained Transfer (L5->L6),1,42377,78.9,687,265
+c) 15x15 Pretrained Transfer (L5->L6),1,42770,77.52,435,393
+c) 15x15 Pretrained Transfer (L5->L6),1,43370,93.35,154,600
+c) 15x15 Pretrained Transfer (L5->L6),1,43689,112.66,925,319
+c) 15x15 Pretrained Transfer (L5->L6),1,44289,101.45,238,600
+c) 15x15 Pretrained Transfer (L5->L6),1,44631,87.33,648,342
+c) 15x15 Pretrained Transfer (L5->L6),1,45021,72.95,374,390
+c) 15x15 Pretrained Transfer (L5->L6),1,45410,104.01,747,389
+c) 15x15 Pretrained Transfer (L5->L6),1,46010,64.75,0,600
+c) 15x15 Pretrained Transfer (L5->L6),1,46277,76.18,667,267
+c) 15x15 Pretrained Transfer (L5->L6),1,46877,93.7,228,600
+c) 15x15 Pretrained Transfer (L5->L6),1,47222,105.5,806,345
+c) 15x15 Pretrained Transfer (L5->L6),1,47508,94.44,816,286
+c) 15x15 Pretrained Transfer (L5->L6),1,47852,64.91,320,344
+c) 15x15 Pretrained Transfer (L5->L6),1,48137,82.95,687,285
+c) 15x15 Pretrained Transfer (L5->L6),1,48616,92.76,483,479
+c) 15x15 Pretrained Transfer (L5->L6),1,48932,81.89,626,316
+c) 15x15 Pretrained Transfer (L5->L6),1,49192,92.4,840,260
+c) 15x15 Pretrained Transfer (L5->L6),1,49582,97.1,680,390
+c) 15x15 Pretrained Transfer (L5->L6),1,49954,102.98,746,372
+c) 15x15 Pretrained Transfer (L5->L6),1,50354,78.2,428,400
+c) 15x15 Pretrained Transfer (L5->L6),1,50691,89.63,653,337
+c) 15x15 Pretrained Transfer (L5->L6),2,428,35.92,232,428
+c) 15x15 Pretrained Transfer (L5->L6),2,965,49.58,167,537
+c) 15x15 Pretrained Transfer (L5->L6),2,1177,27.83,266,212
+c) 15x15 Pretrained Transfer (L5->L6),2,1659,45.43,63,482
+c) 15x15 Pretrained Transfer (L5->L6),2,2005,57.59,327,346
+c) 15x15 Pretrained Transfer (L5->L6),2,2376,80.79,519,371
+c) 15x15 Pretrained Transfer (L5->L6),2,2760,34.41,258,384
+c) 15x15 Pretrained Transfer (L5->L6),2,2999,19.66,79,239
+c) 15x15 Pretrained Transfer (L5->L6),2,3452,6.02,62,453
+c) 15x15 Pretrained Transfer (L5->L6),2,3901,73.46,289,449
+c) 15x15 Pretrained Transfer (L5->L6),2,4223,57.08,376,322
+c) 15x15 Pretrained Transfer (L5->L6),2,4651,55.72,229,428
+c) 15x15 Pretrained Transfer (L5->L6),2,5042,73.99,355,391
+c) 15x15 Pretrained Transfer (L5->L6),2,5460,71.47,277,418
+c) 15x15 Pretrained Transfer (L5->L6),2,5792,58.13,326,332
+c) 15x15 Pretrained Transfer (L5->L6),2,6193,74.34,333,401
+c) 15x15 Pretrained Transfer (L5->L6),2,6558,56.85,285,365
+c) 15x15 Pretrained Transfer (L5->L6),2,6873,74.9,530,315
+c) 15x15 Pretrained Transfer (L5->L6),2,7421,103.47,550,548
+c) 15x15 Pretrained Transfer (L5->L6),2,7740,53.36,309,319
+c) 15x15 Pretrained Transfer (L5->L6),2,7987,74.68,679,247
+c) 15x15 Pretrained Transfer (L5->L6),2,8466,42.06,188,479
+c) 15x15 Pretrained Transfer (L5->L6),2,8888,27.33,0,422
+c) 15x15 Pretrained Transfer (L5->L6),2,9338,21.4,9,450
+c) 15x15 Pretrained Transfer (L5->L6),2,9779,75.59,329,441
+c) 15x15 Pretrained Transfer (L5->L6),2,10122,64.92,467,343
+c) 15x15 Pretrained Transfer (L5->L6),2,10601,86.26,313,479
+c) 15x15 Pretrained Transfer (L5->L6),2,10847,32.74,183,246
+c) 15x15 Pretrained Transfer (L5->L6),2,11326,40.71,0,479
+c) 15x15 Pretrained Transfer (L5->L6),2,11603,60.88,469,277
+c) 15x15 Pretrained Transfer (L5->L6),2,12029,67.99,393,426
+c) 15x15 Pretrained Transfer (L5->L6),2,12429,28.4,19,400
+c) 15x15 Pretrained Transfer (L5->L6),2,12770,22.39,0,341
+c) 15x15 Pretrained Transfer (L5->L6),2,13083,17.52,0,313
+c) 15x15 Pretrained Transfer (L5->L6),2,13379,29.29,34,296
+c) 15x15 Pretrained Transfer (L5->L6),2,13688,43.71,213,309
+c) 15x15 Pretrained Transfer (L5->L6),2,14005,92.98,712,317
+c) 15x15 Pretrained Transfer (L5->L6),2,14344,13.61,0,339
+c) 15x15 Pretrained Transfer (L5->L6),2,14636,23.53,0,292
+c) 15x15 Pretrained Transfer (L5->L6),2,14976,25.85,0,340
+c) 15x15 Pretrained Transfer (L5->L6),2,15261,29.8,61,285
+c) 15x15 Pretrained Transfer (L5->L6),2,15606,82.65,619,345
+c) 15x15 Pretrained Transfer (L5->L6),2,15981,27.0,0,375
+c) 15x15 Pretrained Transfer (L5->L6),2,16377,46.44,90,396
+c) 15x15 Pretrained Transfer (L5->L6),2,16642,40.25,251,265
+c) 15x15 Pretrained Transfer (L5->L6),2,16904,27.78,120,262
+c) 15x15 Pretrained Transfer (L5->L6),2,17197,85.32,857,293
+c) 15x15 Pretrained Transfer (L5->L6),2,17508,31.34,110,311
+c) 15x15 Pretrained Transfer (L5->L6),2,17874,68.04,342,366
+c) 15x15 Pretrained Transfer (L5->L6),2,18316,32.48,47,442
+c) 15x15 Pretrained Transfer (L5->L6),2,18604,44.07,314,288
+c) 15x15 Pretrained Transfer (L5->L6),2,19028,51.36,174,424
+c) 15x15 Pretrained Transfer (L5->L6),2,19375,28.98,0,347
+c) 15x15 Pretrained Transfer (L5->L6),2,19634,63.06,540,259
+c) 15x15 Pretrained Transfer (L5->L6),2,19976,67.58,428,342
+c) 15x15 Pretrained Transfer (L5->L6),2,20525,36.06,0,549
+c) 15x15 Pretrained Transfer (L5->L6),2,20920,53.3,155,395
+c) 15x15 Pretrained Transfer (L5->L6),2,21254,52.96,238,334
+c) 15x15 Pretrained Transfer (L5->L6),2,21838,68.11,385,584
+c) 15x15 Pretrained Transfer (L5->L6),2,22143,66.05,479,305
+c) 15x15 Pretrained Transfer (L5->L6),2,22534,39.74,35,391
+c) 15x15 Pretrained Transfer (L5->L6),2,22893,51.61,139,359
+c) 15x15 Pretrained Transfer (L5->L6),2,23201,71.82,528,308
+c) 15x15 Pretrained Transfer (L5->L6),2,23517,94.14,856,316
+c) 15x15 Pretrained Transfer (L5->L6),2,23836,65.26,409,319
+c) 15x15 Pretrained Transfer (L5->L6),2,24261,69.05,244,425
+c) 15x15 Pretrained Transfer (L5->L6),2,24601,104.85,1010,340
+c) 15x15 Pretrained Transfer (L5->L6),2,25155,66.71,81,554
+c) 15x15 Pretrained Transfer (L5->L6),2,25421,81.84,690,266
+c) 15x15 Pretrained Transfer (L5->L6),2,25738,85.53,651,317
+c) 15x15 Pretrained Transfer (L5->L6),2,25970,68.23,610,232
+c) 15x15 Pretrained Transfer (L5->L6),2,26317,51.93,289,347
+c) 15x15 Pretrained Transfer (L5->L6),2,26711,23.06,0,394
+c) 15x15 Pretrained Transfer (L5->L6),2,27099,101.57,680,388
+c) 15x15 Pretrained Transfer (L5->L6),2,27580,15.84,0,481
+c) 15x15 Pretrained Transfer (L5->L6),2,27840,47.0,374,260
+c) 15x15 Pretrained Transfer (L5->L6),2,28075,36.7,277,235
+c) 15x15 Pretrained Transfer (L5->L6),2,28476,24.54,109,401
+c) 15x15 Pretrained Transfer (L5->L6),2,28734,51.42,505,258
+c) 15x15 Pretrained Transfer (L5->L6),2,29171,44.38,43,437
+c) 15x15 Pretrained Transfer (L5->L6),2,29406,68.15,635,235
+c) 15x15 Pretrained Transfer (L5->L6),2,29805,86.21,479,399
+c) 15x15 Pretrained Transfer (L5->L6),2,30155,37.65,66,350
+c) 15x15 Pretrained Transfer (L5->L6),2,30493,82.27,538,338
+c) 15x15 Pretrained Transfer (L5->L6),2,31052,76.61,149,559
+c) 15x15 Pretrained Transfer (L5->L6),2,31340,57.72,426,288
+c) 15x15 Pretrained Transfer (L5->L6),2,31710,82.55,560,370
+c) 15x15 Pretrained Transfer (L5->L6),2,31967,78.13,694,257
+c) 15x15 Pretrained Transfer (L5->L6),2,32335,86.77,680,368
+c) 15x15 Pretrained Transfer (L5->L6),2,32861,73.39,190,526
+c) 15x15 Pretrained Transfer (L5->L6),2,33252,95.44,713,391
+c) 15x15 Pretrained Transfer (L5->L6),2,33624,74.98,466,372
+c) 15x15 Pretrained Transfer (L5->L6),2,33985,80.04,555,361
+c) 15x15 Pretrained Transfer (L5->L6),2,34462,82.58,347,477
+c) 15x15 Pretrained Transfer (L5->L6),2,34826,94.16,668,364
+c) 15x15 Pretrained Transfer (L5->L6),2,35146,63.7,436,320
+c) 15x15 Pretrained Transfer (L5->L6),2,35726,68.5,22,580
+c) 15x15 Pretrained Transfer (L5->L6),2,36312,79.09,112,586
+c) 15x15 Pretrained Transfer (L5->L6),2,36729,113.03,831,417
+c) 15x15 Pretrained Transfer (L5->L6),2,37329,99.5,130,600
+c) 15x15 Pretrained Transfer (L5->L6),2,37748,93.11,563,419
+c) 15x15 Pretrained Transfer (L5->L6),2,38219,104.29,619,471
+c) 15x15 Pretrained Transfer (L5->L6),2,38819,115.45,508,600
+c) 15x15 Pretrained Transfer (L5->L6),2,39057,74.67,684,238
+c) 15x15 Pretrained Transfer (L5->L6),2,39540,86.87,395,483
+c) 15x15 Pretrained Transfer (L5->L6),2,39854,89.56,694,314
+c) 15x15 Pretrained Transfer (L5->L6),2,40167,59.57,365,313
+c) 15x15 Pretrained Transfer (L5->L6),2,40691,106.16,512,524
+c) 15x15 Pretrained Transfer (L5->L6),2,41087,83.49,522,396
+c) 15x15 Pretrained Transfer (L5->L6),2,41602,100.95,489,515
+c) 15x15 Pretrained Transfer (L5->L6),2,41974,70.13,392,372
+c) 15x15 Pretrained Transfer (L5->L6),2,42267,87.57,717,293
+c) 15x15 Pretrained Transfer (L5->L6),2,42585,76.57,562,318
+c) 15x15 Pretrained Transfer (L5->L6),2,43056,126.09,931,471
+c) 15x15 Pretrained Transfer (L5->L6),2,43632,77.49,144,576
+c) 15x15 Pretrained Transfer (L5->L6),2,44073,94.69,553,441
+c) 15x15 Pretrained Transfer (L5->L6),2,44431,115.22,914,358
+c) 15x15 Pretrained Transfer (L5->L6),2,44744,86.12,617,313
+c) 15x15 Pretrained Transfer (L5->L6),2,45344,71.9,0,600
+c) 15x15 Pretrained Transfer (L5->L6),2,45739,94.8,615,395
+c) 15x15 Pretrained Transfer (L5->L6),2,46215,81.89,350,476
+c) 15x15 Pretrained Transfer (L5->L6),2,46499,33.21,108,284
+c) 15x15 Pretrained Transfer (L5->L6),2,46846,94.73,671,347
+c) 15x15 Pretrained Transfer (L5->L6),2,47446,105.6,314,600
+c) 15x15 Pretrained Transfer (L5->L6),2,47760,102.26,842,314
+c) 15x15 Pretrained Transfer (L5->L6),2,48120,122.65,1070,360
+c) 15x15 Pretrained Transfer (L5->L6),2,48541,90.84,531,421
+c) 15x15 Pretrained Transfer (L5->L6),2,48775,58.01,500,234
+c) 15x15 Pretrained Transfer (L5->L6),2,49146,75.79,469,371
+c) 15x15 Pretrained Transfer (L5->L6),2,49545,102.31,673,399
+c) 15x15 Pretrained Transfer (L5->L6),2,49861,88.69,718,316
+c) 15x15 Pretrained Transfer (L5->L6),2,50414,70.77,9,553
+c) 15x15 Pretrained Transfer (L5->L6),2,50705,77.59,589,291
+c) 15x15 Pretrained Transfer (L5->L6),2,51151,106.89,678,446

@@ -19,6 +19,8 @@ web/.vite-temp/
 # Redundant temporary run backups & scratch scripts
 *_backup*/
 scratch/
+results/paper_data/experiments/
+results/paper_data/__pycache__/
 
 # Operating System Files
 .DS_Store

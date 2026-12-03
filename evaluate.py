@@ -20,11 +20,15 @@ from levels import calc_stars, load_levels
 
 def run_episode(policy, cfg, seed):
     game = PacmanGame(cfg, seed=seed)
+    wall_collisions = 0
     while not game.done:
-        game.step(policy.act(game))
+        ev = game.step(policy.act(game))
+        if ev.get("stationary"):
+            wall_collisions += 1
     return {"won": int(game.won), "score": game.score, "lives": game.lives, "steps": game.steps,
             "pellets": game.pellets_total - game.pellets_left,
-            "stars": calc_stars(cfg, game.score, game.lives, game.won)}
+            "stars": calc_stars(cfg, game.score, game.lives, game.won),
+            "wall_collisions": wall_collisions}
 
 
 def evaluate_policy(make_policy, cfg, episodes):
@@ -45,15 +49,19 @@ def main():
     ap.add_argument("--levels", type=int, nargs="*", default=None)
     ap.add_argument("--ckpt-dir", default="checkpoints")
     ap.add_argument("--results-dir", default="results")
+    ap.add_argument("--model", default=None, help="optional single PPO .zip checkpoint path")
+    ap.add_argument("--masked", action=argparse.BooleanOptionalAction, default=True)
+    ap.add_argument("--evasion", action=argparse.BooleanOptionalAction, default=True)
+    ap.add_argument("--anti-stall", action=argparse.BooleanOptionalAction, default=True)
     args = ap.parse_args()
     os.makedirs(args.results_dir, exist_ok=True)
 
     levels = [c for c in load_levels() if not args.levels or c["id"] in args.levels]
     policies = {"random": lambda ep: RandomPolicy(seed=ep)}
-    ckpts = sorted(glob.glob(os.path.join(args.ckpt_dir, "ppo_*.zip")))
+    ckpts = [args.model] if args.model else sorted(glob.glob(os.path.join(args.ckpt_dir, "ppo_*.zip")))
     for path in ckpts:
         try:
-            ppo = PPOPolicy(path)
+            ppo = PPOPolicy(path, masked=args.masked, evasion=args.evasion, anti_stall=args.anti_stall)
             policies[ppo.name] = (lambda p: (lambda ep: p))(ppo)
         except ImportError:
             print("stable-baselines3 not installed: skipping PPO checkpoints")

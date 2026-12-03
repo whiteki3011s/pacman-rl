@@ -42,6 +42,23 @@ class GridCNN(BaseFeaturesExtractor):
         return self.linear(self.cnn(obs))
 
 
+class FlatGridCNN(BaseFeaturesExtractor):
+    """Ablation CNN without AdaptiveAvgPool2d: flattens full 64 x H x W tensor."""
+
+    def __init__(self, observation_space, features_dim=256):
+        super().__init__(observation_space, features_dim)
+        channels, h, w = observation_space.shape
+        self.cnn = nn.Sequential(
+            nn.Conv2d(channels, 32, 3, padding=1), nn.ReLU(),
+            nn.Conv2d(32, 64, 3, padding=1), nn.ReLU(),
+            nn.Conv2d(64, 64, 3, padding=1), nn.ReLU(),
+            nn.Flatten())
+        self.linear = nn.Sequential(nn.Linear(64 * h * w, features_dim), nn.ReLU())
+
+    def forward(self, obs):
+        return self.linear(self.cnn(obs))
+
+
 class TrainingCallback(BaseCallback):
     """Saves checkpoints at fixed % of training, logs every finished episode,
     and automatically introduces new mazes when 3 stars are achieved."""
@@ -153,11 +170,22 @@ class TrainingCallback(BaseCallback):
         self.close()
 
 
+def _legal_action_mask(env):
+    g = env.unwrapped.game
+    mask = [False, False, False, False]
+    for a in g.legal_moves(g.pacman):
+        mask[a] = True
+    if not any(mask):
+        mask = [True, True, True, True]
+    return mask
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--start-level", type=int, default=None, help="curriculum start level")
     ap.add_argument("--level", type=int, default=1)
     ap.add_argument("--curriculum", action="store_true", help="train on levels 1..N in order")
+    ap.add_argument("--random-level", action="store_true", help="sample random level in 1..max-level per reset")
     ap.add_argument("--auto-advance", action="store_true", help="introduce new mazes dynamically as soon as 3 stars are achieved")
     ap.add_argument("--resume", default=None, help="path to existing PPO checkpoint to resume training from")
     ap.add_argument("--max-level", type=int, default=10)
@@ -165,10 +193,22 @@ def main():
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--ckpt-dir", default="checkpoints")
     ap.add_argument("--results-dir", default="results")
+    ap.add_argument("--no-step-decay", action="store_true", help="disable R_STEP and R_STATIONARY penalties")
+    ap.add_argument("--no-adaptive-pool", action="store_true", help="use FlatGridCNN instead of AdaptiveAvgPool2d")
+    ap.add_argument("--algo", choices=["ppo", "dqn", "maskable_ppo"], default="ppo")
     args = ap.parse_args()
 
     os.makedirs(args.ckpt_dir, exist_ok=True)
     os.makedirs(args.results_dir, exist_ok=True)
+    cnn_cls = FlatGridCNN if args.no_adaptive_pool else GridCNN
+    step_decay = not args.no_step_decay
+
+    def make_env(lvl):
+        e = PacmanEnv(level_id=lvl, random_level=args.random_level, max_level=args.max_level, step_decay=step_decay)
+        if args.algo == "maskable_ppo":
+            from sb3_contrib.common.wrappers import ActionMasker
+            e = ActionMasker(e, _legal_action_mask)
+        return Monitor(e)
 
     tb_dir = None
     try:
@@ -177,13 +217,25 @@ def main():
     except ImportError:
         pass
 
+    def build_model(target_env):
+        pk = dict(features_extractor_class=cnn_cls, features_extractor_kwargs=dict(features_dim=256))
+        if args.algo == "dqn":
+            from stable_baselines3 import DQN
+            return DQN("CnnPolicy", target_env, seed=args.seed, verbose=1, tensorboard_log=tb_dir,
+                       learning_rate=3e-4, buffer_size=50_000, learning_starts=2_000, batch_size=64,
+                       gamma=0.99, target_update_interval=1000, policy_kwargs=pk)
+        if args.algo == "maskable_ppo":
+            from sb3_contrib import MaskablePPO
+            return MaskablePPO("CnnPolicy", target_env, seed=args.seed, verbose=1, tensorboard_log=tb_dir,
+                               n_steps=1024, batch_size=256, n_epochs=4, gamma=0.99, ent_coef=0.01,
+                               learning_rate=3e-4, policy_kwargs=pk)
+        return PPO("CnnPolicy", target_env, seed=args.seed, verbose=1, tensorboard_log=tb_dir,
+                   n_steps=1024, batch_size=256, n_epochs=4, gamma=0.99, ent_coef=0.01,
+                   learning_rate=3e-4, policy_kwargs=pk)
+
     def load_or_create_model(target_env, resume_path):
         if not resume_path:
-            m = PPO("CnnPolicy", target_env, seed=args.seed, verbose=1, tensorboard_log=tb_dir,
-                    n_steps=1024, batch_size=256, n_epochs=4, gamma=0.99, ent_coef=0.01,
-                    learning_rate=3e-4,
-                    policy_kwargs=dict(features_extractor_class=GridCNN,
-                                       features_extractor_kwargs=dict(features_dim=256)))
+            m = build_model(target_env)
             m.save(os.path.join(args.ckpt_dir, "ppo_000"))
             return m
 
@@ -194,17 +246,13 @@ def main():
         except Exception as e:
             print(f"Transferring weights from {resume_path} to environment space {target_env.observation_space.shape}...")
             tmp = PPO.load(resume_path, device="cpu")
-            m = PPO("CnnPolicy", target_env, seed=args.seed, verbose=1, tensorboard_log=tb_dir,
-                    n_steps=1024, batch_size=256, n_epochs=4, gamma=0.99, ent_coef=0.01,
-                    learning_rate=3e-4,
-                    policy_kwargs=dict(features_extractor_class=GridCNN,
-                                       features_extractor_kwargs=dict(features_dim=256)))
+            m = build_model(target_env)
             m.policy.load_state_dict(tmp.policy.state_dict(), strict=False)
             return m
 
     if args.auto_advance:
         start_level = args.start_level or args.level
-        env = Monitor(PacmanEnv(level_id=start_level))
+        env = make_env(start_level)
         model = load_or_create_model(env, args.resume)
 
         callback = TrainingCallback(args.timesteps, args.ckpt_dir,
@@ -226,7 +274,7 @@ def main():
     per_stage = args.timesteps // len(stages)
     total = per_stage * len(stages)
 
-    env = Monitor(PacmanEnv(level_id=stages[0]))
+    env = make_env(stages[0])
     model = load_or_create_model(env, args.resume)
 
     callback = TrainingCallback(total, args.ckpt_dir, os.path.join(args.results_dir, "train_log.csv"),
@@ -236,16 +284,12 @@ def main():
         for i, level in enumerate(stages):
             print(f"=== Training on level {level} for {per_stage} steps ===")
             if i > 0:
-                stage_env = Monitor(PacmanEnv(level_id=level))
+                stage_env = make_env(level)
                 if stage_env.observation_space != model.observation_space:
                     print(f"\n[Tier Transition] Transferring weights from {model.observation_space.shape} to {stage_env.observation_space.shape} (Compact 15x15 -> Arcade Standard 28x31).")
                     model.save(os.path.join(args.ckpt_dir, f"level_{stages[i-1]}_final"))
                     tmp_policy = model.policy
-                    model = PPO("CnnPolicy", stage_env, seed=args.seed, verbose=1, tensorboard_log=tb_dir,
-                                n_steps=1024, batch_size=256, n_epochs=4, gamma=0.99, ent_coef=0.01,
-                                learning_rate=3e-4,
-                                policy_kwargs=dict(features_extractor_class=GridCNN,
-                                                   features_extractor_kwargs=dict(features_dim=256)))
+                    model = build_model(stage_env)
                     model.policy.load_state_dict(tmp_policy.state_dict(), strict=False)
                     callback.init_callback(model)
                 else:
