@@ -110,3 +110,8 @@ play.py / record.py       Pygame renderer & side-by-side comparison GIF generato
 results/paper_data/       Full empirical audit (REPORT.md, raw/*.csv, tables/*.md, figures/*.png|pdf)
 tests/                    19 deterministic unit tests
 ```
+
+---
+
+## License
+This project (**Pac-Man + Reinforcement Learning (`pacman-rl`)**) is released under the [MIT License](LICENSE).
