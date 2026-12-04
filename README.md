@@ -7,10 +7,31 @@ A deterministic, headless grid-based Pac-Man RL testbed spanning **10 progressiv
 ---
 
 ## Setup & Tests
+
+### Install via pip (`pacman-rl`)
 ```bash
-pip install -r requirements.txt
-# Optional for --algo maskable_ppo baseline:
-pip install sb3-contrib
+# Core headless engine, Gymnasium PacmanEnv & BFS/Random/Shield bots:
+pip install pacman-rl
+
+# With RL training (PyTorch, Stable-Baselines3, MaskablePPO):
+pip install "pacman-rl[rl]"
+
+# Full install (RL + Pygame GUI + GIF/chart tooling):
+pip install "pacman-rl[all]"
+```
+
+```python
+from pacman_rl import PacmanEnv, PacmanGame, BFSBot, get_level
+
+env = PacmanEnv(level_id=6)
+obs, info = env.reset(seed=0)
+```
+
+Installed CLI entry points: `pacman-rl-play`, `pacman-rl-train`, `pacman-rl-eval`, `pacman-rl-record`.
+
+### Local Development Setup
+```bash
+pip install -e ".[all]"   # or: pip install -r requirements.txt
 python -m unittest discover tests -v      # 19 unit tests should pass
 ```
 

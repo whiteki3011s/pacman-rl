@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pacman-rl"
+version = "0.1.0"
+description = "Deterministic multi-scale Pac-Man Gymnasium environment and neuro-symbolic PPO benchmark suite"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Abhay Sharma", email = "sharmaabhay2006@gmail.com" },
+]
+keywords = ["pacman", "reinforcement-learning", "gymnasium", "ppo", "neuro-symbolic", "benchmark"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Games/Entertainment :: Arcade",
+]
+dependencies = [
+    "numpy>=1.24",
+    "gymnasium>=0.29",
+]
+
+[project.optional-dependencies]
+rl = [
+    "torch>=2.0",
+    "stable-baselines3>=2.0",
+    "sb3-contrib>=2.0",
+    "tensorboard",
+]
+gui = [
+    "pygame>=2.5",
+    "Pillow>=10.0",
+    "matplotlib>=3.7",
+]
+all = [
+    "pacman-rl[rl,gui]",
+]
+
+[project.scripts]
+pacman-rl-train = "pacman_rl.train:main"
+pacman-rl-eval = "pacman_rl.evaluate:main"
+pacman-rl-play = "pacman_rl.play:main"
+pacman-rl-record = "pacman_rl.record:main"
+
+[project.urls]
+Homepage = "https://github.com/whiteki3011s/pacman-rl"
+Repository = "https://github.com/whiteki3011s/pacman-rl"
+Issues = "https://github.com/whiteki3011s/pacman-rl/issues"
+
+[tool.setuptools.packages.find]
+include = ["pacman_rl*"]
+
+[tool.setuptools.package-data]
+pacman_rl = ["levels.json", "levels/*.txt"]
